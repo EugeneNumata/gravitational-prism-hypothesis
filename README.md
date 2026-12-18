@@ -12,6 +12,8 @@
 
 **研究段階：探索的仮説・数値実験。重力波の人工的な蓄積、制御放出、実用発電、時間制御は未実証です。** 本プロジェクトは査読済み論文ではありません。着想は Eugene Numata によるもので、数式整理・コード・文書作成にはAI支援を利用しています。
 
+**Phase V　位相を揃える条件と必要質量**　[研究報告書](docs/PHASE_V_REVIEW_JA.md) · [比較図](results/phase_v/mass.png) · [計算結果と実行記録](results/phase_v/)
+
 **Phase IV　質量分布による重力波の集束**　[研究報告書](docs/PHASE_IV_REVIEW_JA.md) · [比較図](results/phase_iv/comparison.png) · [計算結果と実行記録](results/phase_iv/)
 
 ## 1. 研究の本来の目的

@@ -10,6 +10,8 @@ Research initiated: 2026-12-18
 
 **Status: exploratory hypothesis and numerical studies. No artificial gravitational-wave storage, controlled release, practical power generation or time control has been demonstrated.** This is not a peer-reviewed paper. AI assistance is used in mathematical organization, software development and documentation.
 
+**Phase V — Wavefront alignment and mass requirements** · [Report in Japanese](docs/PHASE_V_REVIEW_JA.md) · [Comparison figure](results/phase_v/mass.png) · [Numerical results and run logs](results/phase_v/)
+
 **Phase IV — Gravitational-wave focusing by distributed masses** · [Report in Japanese](docs/PHASE_IV_REVIEW_JA.md) · [Comparison figure](results/phase_iv/comparison.png) · [Numerical results and run logs](results/phase_iv/)
 
 ## Research vision
