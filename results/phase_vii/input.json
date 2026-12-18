@@ -1,0 +1,49 @@
+{
+  "base": "ccc38855ae43e296a10fc5c068d721ee45fa7079",
+  "seed": null,
+  "units": "G=c=M=1",
+  "ell": 2,
+  "star": {
+    "R": 2.26,
+    "compactness": 0.4424778761061947,
+    "pc_over_e": 37.66376789673714,
+    "center": -75.3093292704762,
+    "surface": -1.8204416570531112,
+    "length": 73.48888761342309,
+    "minimum_x": -32.67620762612205,
+    "floor": 0.007592283832128517,
+    "inner_face": 0.10524549366978098,
+    "outer_face": 0.0753462056954114,
+    "peak": 0.15128669957006938,
+    "gap": 0.14369441573794087
+  },
+  "peak_x": 2.389414968379052,
+  "peak_r": 3.2807764064044154,
+  "top": 0.15128669957006938,
+  "threshold": 2.594010785740847,
+  "threshold_pc": 1.1971334081193412,
+  "profile_points": 1104,
+  "profile_scaled_error": 6.938893903907228e-18,
+  "phase_vi_sources": {
+    "experiments/phase_vi.py": "413d05610797be1b805813a3e0ceb4d5f7d93e2dcfdf83fe94599d9c5f6e9244",
+    "gph/relativity_mat_core/axial.py": "f0ade0ce49971173ca29de85094bbffa98fde975cbe1872f1eb2ecaa679f8474",
+    "gph/relativity_mat_core/axial_time.py": "3ad51895b99a75908b69e9e61cc38f1673d382f3e3369af63a1e97ceb61d9316"
+  },
+  "hashes": {
+    "experiments/phase_vii.py": "b7089e94aec220566460c071be136b8d5855ab05e45d063317d091d0e8e357c2",
+    "gph/relativity_mat_core/confinement.py": "232e590297b381a57de0c656bc24ca4c718bc0d7808a1270b8476b9ab2264c61",
+    "results/phase_vi/input.json": "331ebaf3bea1e005b539ea276e7e677372b68fcff06f45ac2189c1b6f7886c21",
+    "results/phase_vi/poles.csv": "cf41f908c4fe1cdb9621ba1e756ded715ec6a1483effeca2fec9b63d1ec5c866",
+    "results/phase_vi/packets.csv": "2c143f8010c7c3afc3f998022742353c217be51dcd02c4c0170df9c0a73081d3",
+    "results/phase_vi/potential.csv": "8f665a5e222a82199d25de591f40b27d62c18473e5bb64c9792a6056fab8f0aa"
+  },
+  "python": "3.9.6",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "packet": "Phase VI sin^4, T=600, start=70, observer x~30, dt/dx=0.45",
+  "averaging_M": [
+    100,
+    300
+  ],
+  "controls": "modified V only, no GR source inferred"
+}
