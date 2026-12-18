@@ -1,0 +1,8 @@
+{
+  "seconds": 21.898995417,
+  "sha256": "6793186db93cd718cdd67d7ce4125a364ff3bdf4d1cbfcc455a4f201791ceffa",
+  "carrier": 0.34103469083200977,
+  "gamma": 0.0007301664293792455,
+  "model": "two disjoint initial ingoing packets, T=600, net flux positive outward",
+  "prescription": "a=exp(-gamma*separation), phase=omega*separation+pi+error"
+}

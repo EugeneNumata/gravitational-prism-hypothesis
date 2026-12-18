@@ -1,0 +1,8 @@
+{
+  "sha256": "b18eb8692e3ba00e227e89af97075ee8cb17983a52a443d6e0ea97ece1a311c4",
+  "assumptions": "Flat input energy per Hz, normalized after filtering, perfect spatial matching for upper bound. No GR coupling assumed.",
+  "hold_s": 1.0,
+  "release_s": 0.01,
+  "hold_fraction": 0.9,
+  "release_fraction": 0.9
+}
