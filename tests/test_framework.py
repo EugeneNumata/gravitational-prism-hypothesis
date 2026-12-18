@@ -50,6 +50,15 @@ class Laboratory(unittest.TestCase):
         self.assertAlmostEqual(m["R"],1.,places=9)
         self.assertLess(m["T"],1e-12)
 
+    def test_reflecting_boundaries_and_source(self):
+        n=np.ones((50,32)); h=c/100/16
+        for boundary,inc in [("soft",np.sin(np.pi*(np.arange(32)+.5)/32)),("hard",np.ones(32))]:
+            u,m=solve(n,h,100,inc,boundary_y=boundary)
+            np.testing.assert_allclose(m['T'],1.,rtol=1e-9)
+            self.assertLess(m['R'],1e-12)
+            a,_=solve(n,h,100,2j*inc,boundary_y=boundary)
+            np.testing.assert_allclose(a,2j*u,atol=1e-10)
+
     def test_dispersive_time_mode(self):
         a,b=check_mode(16),check_mode(32)
         self.assertLess(b['relative_error'],a['relative_error']/3)

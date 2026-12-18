@@ -22,7 +22,8 @@ DEFAULTS={
  "ranking":{"seed":20261218,"samples":256},"observed":{"seed":20261218},
  "field":{"shape":"prism","frequency_Hz":100.,"ppw":12,"delta_n":.25,"loss":0.,
           "law":"inverse_square","turns":1.15,"radius_L":1.5,"half_width_L":.32,
-          "cell_width_L":6,"scatter":0.,"seed":20261218},
+          "cell_width_L":6,"boundary_y":"periodic","source_phase_rad":0.,"source_amplitude":1.,
+          "source_y_L":0.,"beam_width_L":0.,"scatter":0.,"seed":20261218},
  "bench":{"frequency_Hz":100.},"guide":{"frequency_Hz":100.,"half_width_m":1000.},
  "clocks":{"frequency_Hz":100.,"strain_peak":1e-21},
  "compare":{"frequency_Hz":100.,"ppw":12},"dispersion":{"ppw":32}
@@ -32,7 +33,7 @@ def validate(kind,changes):
     defaults=DEFAULTS[kind]
     if not isinstance(changes,dict) or set(changes)-set(defaults): raise ValueError("unknown parameter")
     p={**defaults,**changes}
-    ranges={"frequency_Hz":(40,160),"ppw":(8,32),"cell_width_L":(4,12),"delta_n":(0,1),"loss":(0,.2),
+    ranges={"source_phase_rad":(-6.284,6.284),"source_amplitude":(.01,10.),"source_y_L":(-2,2),"beam_width_L":(0.,4.),"frequency_Hz":(40,160),"ppw":(8,32),"cell_width_L":(4,12),"delta_n":(0,1),"loss":(0,.2),
             "samples":(16,2048),"half_width_m":(.01,1e10),"strain_peak":(1e-30,1e-10),"ra_deg":(0,360),
             "dec_deg":(-90,90),"gps":(0,2e9),"turns":(.2,4.),"radius_L":(.3,2.),"half_width_L":(.1,1),
             "scatter":(0,.1),"seed":(0,2**32-1)}
@@ -40,6 +41,7 @@ def validate(kind,changes):
         if key in p and (type(p[key]) not in (int,float) or not lo<=p[key]<=hi or
                          (type(defaults[key]) is int and type(p[key]) is not int)):
             raise ValueError(f"{key} must be within [{lo},{hi}] and match the input type")
+    if "boundary_y" in p and p["boundary_y"] not in ("periodic","hard","soft"): raise ValueError("unknown boundary")
     if "shape" in p and p["shape"] not in NAMES: raise ValueError("unknown shape")
     if "law" in p and p["law"] not in ("constant","inverse_square","lorentz","peters_sheet"): raise ValueError("unknown dispersion law")
     if kind=="field" and p["radius_L"]+p["half_width_L"]>=p["cell_width_L"]/2 and p["shape"] in ("ring","log_spiral","arch_spiral"):
@@ -48,9 +50,11 @@ def validate(kind,changes):
 
 def field(out,p):
     x,y,n,u,j,m=device(p["shape"],p["frequency_Hz"],p["ppw"],p["cell_width_L"],p["delta_n"],p["loss"],
-                        p["law"],turns=p["turns"],radius=p["radius_L"],width=p["half_width_L"],scatter=p["scatter"],seed=p["seed"])
+                        p["law"],turns=p["turns"],radius=p["radius_L"],width=p["half_width_L"],scatter=p["scatter"],seed=p["seed"],
+                        source_phase=p["source_phase_rad"],source_amplitude=p["source_amplitude"],source_y_L=p["source_y_L"],
+                        beam_width_L=p["beam_width_L"],boundary_y=p["boundary_y"])
     np.savez_compressed(out/"field.npz",x_m=x,y_m=y,index=n,field=u,phase_rad=np.angle(u),flux_x_model=j,
-                        flux_y_model=np.imag(u.conj()*np.roll(u,-1,axis=1))/(x[1]-x[0]))
+                        flux_y_model=np.imag(u[:,:-1].conj()*u[:,1:])/(x[1]-x[0]))
     fig,axes=plt.subplots(3,1,figsize=(7,7),sharex=True)
     for ax,z,title in zip(axes,[n.real,abs(u),np.angle(u)],["Re(n)","Amplitude","Phase (rad)"]):
         im=ax.pcolormesh(x/1e6,y/1e6,z.T,shading="auto");fig.colorbar(im,ax=ax,label=title)
