@@ -1,0 +1,11 @@
+{
+  "sphere": 1.15,
+  "disk": 1.0,
+  "ring": 0.85,
+  "binary": 0.25,
+  "u": 0.25,
+  "bay": 1.45,
+  "cylinder": 0.85,
+  "cone": 1.45,
+  "annular": 0.7
+}

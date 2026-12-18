@@ -46,3 +46,13 @@ class Lensing(unittest.TestCase):
             aligned = mean_disk(thin(w,y,'disk',1.),weights)
             self.assertGreater(aligned,weights@analytic_point(w,y))
             self.assertAlmostEqual(mean_disk(thin(w,y,'vacuum',0),weights),1.)
+
+    def test_critical_disk_independent_integral(self):
+        # For a=1 the inner delay is constant. Substitute t=r² in the exterior.
+        import mpmath as mp
+        with mp.workdps(45):
+            for w in (.001, 8, 32, 56, 100):
+                b = mp.mpc(0, -w/2)
+                expected = b*mp.exp(-b) + b**(-b)*mp.gammainc(1+b,b,mp.inf)
+                measured = thin(w,np.array([0.]),'disk',1.)[0,0]
+                self.assertLess(abs(measured/complex(expected)-1),1.e-10)

@@ -1,0 +1,14 @@
+file,comparison,max_abs_diff_over_max_1_and_magnitudes
+apertures.csv,additional diagnostics,0
+band.csv,matched,2.2693376995828704e-16
+depth.csv,matched,9.981025718902382e-19
+energy.csv,matched,0.0
+geometry.csv,additional diagnostics,0
+input.json,additional diagnostics,0
+peaks.csv,matched,0.0
+potential.csv,additional diagnostics,0
+profiles.csv,matched,2.3314683517128287e-15
+selected.json,same selection,0
+sweep.csv,matched,1.9984014443252818e-15
+tilted.csv,matched,0.0
+training.csv,matched,2.220446049250313e-16

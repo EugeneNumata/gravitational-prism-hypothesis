@@ -315,7 +315,8 @@ def manifest(out):
     files = [Path(__file__),ROOT/'gph/earth_gw_core/lensing.py',ROOT/'docs/PHASE_IV_PROTOCOL.md']
     data = dict(source_sha256={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest()
                                for p in files},
-                git_head=subprocess.check_output(['git','rev-parse','HEAD'],text=True,cwd=ROOT).strip(),
+                git_head=(subprocess.check_output(['git','rev-parse','HEAD'],text=True,cwd=ROOT).strip()
+                          if (ROOT/'.git').exists() else None),
                 python=sys.version, platform=platform.platform(), scipy=scipy.__version__,
                 numpy=np.__version__, mpmath=mp.__version__, seed=None,
                 source_z_m=-2*D, observer_z_m=2*D, total_mass_kg=M,

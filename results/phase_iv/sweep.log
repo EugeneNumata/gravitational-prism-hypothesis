@@ -1,0 +1,26 @@
+{'sphere': 1.15, 'disk': 1.0, 'ring': 0.85, 'binary': 0.25, 'u': 0.25, 'bay': 1.45, 'cylinder': 0.85, 'cone': 1.45, 'annular': 0.7} training seconds 2.7193164999999997
+test 8
+test 12
+test 16
+test 20
+test 24
+test 28
+test 32
+test 36
+test 40
+test 44
+test 48
+test 52
+test 56
+scan 0.001
+scan 0.0031622776601683794
+scan 0.01
+scan 0.03162277660168379
+scan 0.1
+scan 0.31622776601683794
+scan 1.0
+scan 3.1622776601683795
+scan 10.0
+scan 31.622776601683793
+scan 100.0
+elapsed seconds 29.954081917
