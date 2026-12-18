@@ -168,6 +168,8 @@ def explore(out, frequency_Hz=100., delta_n=.4, loss_per_L0=.02,scale=1.,ppw=12,
         row["passive_outgoing_port_efficiency"]=passive["outgoing_port_efficiency"]
         rows.append(row)
         curves.extend(dict(shape=shape,**t) for t in trace)
+    for row in rows:
+        row["capture_excess_at_gate_vs_vacuum"]=row["retained_at_gate"]-rows[0]["retained_at_gate"]
     records(out/"capacitor.csv",rows);records(out/"energy.csv",curves)
     from matplotlib import pyplot as plt
     fig,(a,b)=plt.subplots(2,1,figsize=(7,5),sharex=True)
@@ -177,7 +179,7 @@ def explore(out, frequency_Hz=100., delta_n=.4, loss_per_L0=.02,scale=1.,ppw=12,
     for ax in (a,b): ax.axvline(rows[0]["gate_time_s"]*1e3,ls=":",color=".35")
     a.legend(fontsize=8,ncol=3);a.set_ylabel("Stored / incident");b.set_ylabel("Load / incident");b.set_xlabel("Time (ms)")
     fig.tight_layout();fig.savefig(out/"storage.png",dpi=150);plt.close(fig)
-    return {r["shape"]:{k:r[k] for k in ("capture_fraction","tau_first_e_s","retained_at_gate",
+    return {r["shape"]:{k:r[k] for k in ("capture_fraction","tau_first_e_s","retained_at_gate","capture_excess_at_gate_vs_vacuum",
             "hold_net_leak_rate_s","release_efficiency","release_per_incident","outgoing_port_efficiency","passive_outgoing_port_efficiency","Q_equivalent","Q_fit")} for r in rows}
 
 def _one(case):
@@ -208,10 +210,25 @@ def sweep(out,workers=2):
                          example_target_met=r["retained_at_gate"]>=.1 and r["release_efficiency"]>=.5,
                          required_index_ratio=r["delta_n"]/(G*5513/(2*np.pi*r["frequency_Hz"]**2))))
     records(out/"conditions.csv",rows)
-    return dict(factorial_cases=len(scan),numerical_controls=len(checks)+len(controls),
+    # Revisit the coarse-screen winners without claiming a continuous optimum.
+    important={tuple(r[k] for k in ("frequency_Hz","delta_n","loss_per_L0","scale"))
+               for criterion in ("retained_at_gate","release_per_incident")
+               for r in [max(scan,key=lambda x:x[criterion])]}
+    fine=[Case(sh,100.,.4,.02,1.,p) for sh in SHAPES for p in (32,48)]
+    fine.extend(Case(sh,*args,p,"wide_sponge") for args in sorted(important) for sh in SHAPES for p in (24,32))
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        fine_rows=list(pool.map(_one,fine))
+    records(out/"fine_grid.csv",fine_rows)
+    # Scale-only dust extrapolation held constant across this pulse band; nobody
+    # has measured this causal index/loss/readout for terrestrial GW materials.
+    tiny=G*5513/(2*np.pi*100**2)
+    weak=[_one(Case(sh,100.,tiny,0.,1.,12)) for sh in ("vacuum",*SHAPES)]
+    for r in weak: r["excess_gate_vs_vacuum"]=r["retained_at_gate"]-weak[0]["retained_at_gate"]
+    records(out/"weak_contrast.csv",weak)
+    return dict(factorial_cases=len(scan),numerical_controls=len(checks)+len(controls)+len(fine)+len(weak),
                 maximum_retained=max(r["retained_at_gate"] for r in scan),
                 maximum_output=max(r["release_per_incident"] for r in scan),
-                illustrative_target_passes=sum(r["example_target_met"] for r in rows),
+                illustrative_target_passes=int(sum(r["example_target_met"] for r in rows)),
                 validated_Q_candidates=sum(r["Q_fit"] is not None for r in scan),
-                max_global_residual=max(r["max_global_energy_residual"] for r in output),
-                max_local_residual=max(r["max_local_energy_residual"] for r in output))
+                max_global_residual=max(r["max_global_energy_residual"] for r in output+fine_rows+weak),
+                max_local_residual=max(r["max_local_energy_residual"] for r in output+fine_rows+weak))

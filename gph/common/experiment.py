@@ -4,6 +4,7 @@ import hashlib
 import importlib.metadata
 import json
 import platform
+import numpy as np
 import subprocess
 import sys
 import time
@@ -21,6 +22,11 @@ def records(path, rows):
         writer.writeheader()
         writer.writerows(rows)
 
+def json_native(value):
+    if isinstance(value,np.generic):
+        return value.item()
+    raise TypeError(f"Unsupported experiment value: {type(value).__name__}")
+
 def run(kind, params, research_id=None):
     from experiments.suite import run_experiment
     run_id = f"{kind}-{uuid.uuid4().hex[:12]}"
@@ -36,7 +42,7 @@ def run(kind, params, research_id=None):
                               for d in ["gph","experiments"] for p in sorted((ROOT/d).rglob("*.py"))},
                git_head=subprocess.check_output(["git","-C",str(ROOT),"rev-parse","HEAD"],text=True).strip())
     try:
-        doc["metrics"] = run_experiment(kind,params,out)
+        doc["metrics"] = json.loads(json.dumps(run_experiment(kind,params,out),default=json_native,allow_nan=False))
         doc["outcome"] = "completed"
     except Exception:
         doc.update(outcome="failed",error=traceback.format_exc())
@@ -44,5 +50,7 @@ def run(kind, params, research_id=None):
     finally:
         doc["elapsed_s"]=time.perf_counter()-start
         doc["artifacts"]=sorted(p.name for p in out.iterdir())
-        (out/"run.json").write_text(json.dumps(doc,indent=2,ensure_ascii=False,allow_nan=False)+"\n")
+        pending=out/"run.json.part"
+        pending.write_text(json.dumps(doc,indent=2,ensure_ascii=False,allow_nan=False)+"\n")
+        pending.replace(out/"run.json")
     return doc
