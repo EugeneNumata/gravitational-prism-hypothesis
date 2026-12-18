@@ -107,9 +107,10 @@ def items():
                            preset={"shape":shape} if shape else {},status=STATES[state],formula=formula,
                            note=note,source=KIND_SOURCE[family],refs={n:URLS[n] for n in REFS[group]}))
     from .phase_ii import candidates
-    return result+candidates(STATES)
+    from .curvature import candidates as curvature_candidates
+    return result+candidates(STATES)+curvature_candidates(STATES)
 
-KIND_SOURCE = {"bulk_response":"experiments/matter_conversion.py","gw_power":"experiments/matter_conversion.py","storage":"gph/wave_optics_engine/capacitor.py","storage_scan":"gph/wave_optics_engine/capacitor.py","earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
+KIND_SOURCE = {"curvature":"experiments/curvature.py","brill":"experiments/curvature.py","bulk_response":"experiments/matter_conversion.py","gw_power":"experiments/matter_conversion.py","storage":"gph/wave_optics_engine/capacitor.py","storage_scan":"gph/wave_optics_engine/capacitor.py","earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
  "baseline":"experiments/check_baseline.py","ranking":"gph/earth_gw_core/catalog.py",
  "population":"experiments/suite.py","observed":"gph/earth_gw_core/observation.py",
  "field":"gph/wave_optics_engine/helmholtz.py","bench":"experiments/suite.py",

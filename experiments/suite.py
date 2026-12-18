@@ -15,6 +15,8 @@ from gph.earth_gw_core.observation import analyze
 from gph.relativity_mat_core.models import evaluate
 
 DEFAULTS={
+ "curvature":{"frequency_Hz":100., "strain_peak":1.e-21, "half_angle_deg":5., "max_flux_gain":1.e4, "cycles":32},
+ "brill":{"seed_A":-3.5090625},
  "bulk_response":{"frequency_Hz":100.,"loss_tangent":.001,"boost_factor":1.},
  "gw_power":{"drive_Hz":898.85,"strain_peak":1e-21,"intrinsic_Q":1e6,"load_ratio":1.,"control_W":.001,"cooling_W":1.,"burst_s":.1},
  "storage":{"frequency_Hz":100.,"delta_n":.4,"loss_per_L0":.02,"scale":1.,"ppw":12,"boundary":"sponge"},
@@ -40,6 +42,8 @@ def validate(kind,changes):
             "samples":(16,2048),"half_width_m":(.01,1e10),"strain_peak":(1e-30,1e-10),"ra_deg":(0,360),
             "dec_deg":(-90,90),"gps":(0,2e9),"turns":(.2,4.),"radius_L":(.3,2.),"half_width_L":(.1,1),
             "scatter":(0,.1),"seed":(0,2**32-1)}
+    ranges.update(half_angle_deg=(.1, 45.), max_flux_gain=(2., 1.e6), cycles=(8, 64),
+                  seed_A=(-3.51, 4.70))
     ranges.update(boost_factor=(0.,1e19),cooling_W=(0.,1e6),drive_Hz=(40,1500),intrinsic_Q=(1e4,1e8),load_ratio=(0.,100.),control_W=(0.,1e6),burst_s=(.02,1.),loss_tangent=(0.,.1))
     for key,(lo,hi) in ranges.items():
         if key in p and (type(p[key]) not in (int,float) or not lo<=p[key]<=hi or
@@ -134,6 +138,12 @@ def compare(out,f,ppw):
 
 def run_experiment(kind,p,out):
     p=validate(kind,p); f=p.get("frequency_Hz",100.)
+    if kind=="curvature":
+        from experiments.curvature import waves
+        return waves(out,**p)
+    if kind=="brill":
+        from experiments.curvature import brill
+        return brill(out,**p)
     if kind=="bulk_response":
         from experiments.matter_conversion import propagation
         return propagation(out,**p)

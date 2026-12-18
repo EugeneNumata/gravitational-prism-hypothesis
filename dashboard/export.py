@@ -77,12 +77,13 @@ def export(destination):
                           escape(item['id']+'　'+item['name'])+'</h3><small>'+
                           escape(item['core']+' · '+item['status'])+'</small><p><code>'+
                           escape(item['formula'])+'</code></p><p>'+escape(item['scope'])+'</p><p>'+
-                          ' · '.join([link('#'+rid,'実験結果 / '+rid),
+                          ' · '.join([link('#'+rid,('関連計算 / ' if item['id'] in ('L07','L08') else '実験結果 / ')+rid),
                                       asset(item['source'],'Code'),*refs])+'</p></article>')
         citations = ' · '.join([asset('CITATION.cff','Citation'),
                                 asset('docs/DATA_SOURCES.md','Data credits'),
                                 asset('docs/E05_E08_NEGATIVE_RESULT.md','集束の否定的結果'),
-                                asset('docs/PHASE_II_REVIEW_JA.md','Phase II')])
+                                asset('docs/PHASE_II_REVIEW_JA.md','Phase II'),
+                                asset('docs/CURVATURE.md','時空曲率 / Curvature')])
         page = """<!doctype html><html lang="ja"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>GPH Laboratory</title>
 <style>body{font:1rem/1.55 system-ui,sans-serif;color:#182e3b;background:#fbfaf7;max-width:72rem;margin:auto;padding:1.3rem}
