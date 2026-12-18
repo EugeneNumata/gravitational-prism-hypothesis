@@ -1,0 +1,18 @@
+{
+  "seconds": 33.219756292,
+  "script_sha256": "aa6e7ec87f6eb591ec63e09ab0f11afa45a30f3a131ca1bc450bddcc39348480",
+  "training": [
+    80,
+    100,
+    120,
+    160,
+    200
+  ],
+  "test": [
+    90,
+    110,
+    140,
+    180
+  ],
+  "min_ratio": 1.01
+}

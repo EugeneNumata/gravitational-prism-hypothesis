@@ -1,0 +1,12 @@
+{
+  "seconds": 129.732403709,
+  "script_sha256": "28c4e0cba2d0502c6706c9ac49149bf9dd2127f88c91193a942acee1d64aaed5",
+  "targets": {
+    "double": 2.0,
+    "full_point": 30.928871168279315,
+    "full_disk": 54.95682784118076
+  },
+  "radius_step": 0.01,
+  "initial_mass_step": 0.01,
+  "bracket_mass_step": 0.001
+}

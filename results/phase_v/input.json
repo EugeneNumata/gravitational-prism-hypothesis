@@ -1,0 +1,51 @@
+{
+  "source_sha256": {
+    "experiments/phase_v.py": "9fc218f2a3c39b948b25868ab085e200f2e8c42dfad88c7365cac764d387cbf3",
+    "experiments/phase_iv.py": "6cb43bbeb7917e71e01307f02e896b9f9eadbcdce0e9540aeb67d42d26160f05",
+    "gph/earth_gw_core/lensing.py": "661c12b680fd04aad1b5670b80a8378951724c0eb69e29201a7867a60434f214",
+    "gph/earth_gw_core/wavefront.py": "6740cb4dd7dcfa56be0c6d16e44fc746f466979a5f900b101ee314aa11cb1c82",
+    "docs/PHASE_V_PROTOCOL.md": "68bcc1a21eb36c618202cdbb69abf7d3d11d22dd1acba7a92f0e835110f0a888"
+  },
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "mass0_kg": 1.6062625186929896e+33,
+  "mass0_solar": 807.8125851185217,
+  "einstein0_m": 12133768083911.44,
+  "D_m": 3.085677581491367e+19,
+  "base_radius_y": 0.025,
+  "seed": null,
+  "design_hz": 100,
+  "ratios": [
+    1.0,
+    0.1,
+    0.01,
+    0.001,
+    0.0001
+  ],
+  "holdout_hz": [
+    80,
+    120,
+    160,
+    200
+  ],
+  "grid": [
+    0.1,
+    0.25,
+    0.4,
+    0.55,
+    0.7,
+    0.85,
+    1.0,
+    1.15,
+    1.3,
+    1.45,
+    1.5
+  ],
+  "incidence_rad": [
+    0.0,
+    9.830716077315309e-09
+  ],
+  "max_relative_change": 1e-05
+}

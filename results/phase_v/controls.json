@@ -1,0 +1,16 @@
+{
+  "seconds": 42.985064957999995,
+  "script_sha256": "d399b50360f00187af5cfc0bebe74def7a890004df02d7900cff887abb8be054",
+  "carrier_Hz": 100,
+  "cutoff_Hz": 200,
+  "input_s": 0.25,
+  "late_window_s": [
+    0.275,
+    0.375
+  ],
+  "denominator_window_s": [
+    -0.2,
+    0.65
+  ],
+  "Q_control": 30
+}

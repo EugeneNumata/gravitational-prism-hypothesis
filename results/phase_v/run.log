@@ -1,0 +1,16 @@
+2026-12-18 JST | protocol 55eaa52 | local arm64 CPU | 1 BLAS thread
+experiments.phase_v.run(results/phase_v)
+mass 807.8125851185217
+mass 80.78125851185217
+mass 8.078125851185217
+mass 0.8078125851185217
+mass 0.08078125851185218
+threshold grid 20, 40, 60, 80, 100
+time_s 131.616347208
+experiments.phase_v_controls results/phase_v | 42.985064957999995 s
+experiments.phase_v_refine results/phase_v | 129.732403709 s
+experiments.phase_v_band results/phase_v | 33.219756292 s
+design fixed q=0.46 a=0.44
+experiments.phase_v_figure results/phase_v | mass.png
+unittest discover -s tests -v | 33 passed
+Summary transcribed from completed runs. Full inputs and source hashes in JSON files.
