@@ -71,6 +71,14 @@ flowchart TD
 
 - 100 Hzの単一偏極で、ひずみに対する潮汐曲率の指数は1、短波平均した背景の曲率源は2となった。真空のBrill波は初期制約を解き、崩壊と閉じ込めの時間発展は未検証。[時空曲率とGeon](docs/CURVATURE.md)
 
+**後続研究のPhase IV・V**　既存の98項目を維持し、M01〜M08は追加候補として扱う。
+
+- **Phase IV**　正面入射で均一円盤の半径がアインシュタイン半径と等しいと、円盤内の総遅延が一定になり、軸上で位相が揃う。80〜560 Hzの13周波数に等しい入射エネルギーを与えたとき、半径約4.06 auの受信面に届いたエネルギーの合計は、同じ総質量の点レンズの**約4.998倍**だった。[帯域比較](results/phase_iv/band.csv)
+- **Phase V**　全長1.8 kpcの5層環は、基準の点レンズ（約807.8太陽質量）から**総質量を54%減らした371.6太陽質量**で、設計に使わなかった4周波数と2方向の全8条件で基準の受信量を上回った。最小質量は未確定。[評価8条件](results/phase_v/maximin_test.csv)
+- **低質量での上限**　非負の面密度を持つ軸対称の単一薄レンズで、外半径がアインシュタイン半径の1.5倍以下の場合、約0.808太陽質量・100 Hzで固定受信面の受信量を同質量の点レンズから改善できる幅は最大でも0.0112%。この上限は5層環には適用しない。[導出](docs/PHASE_V_REVIEW_JA.md)・[質量別上限](results/phase_v/bounds.csv)
+
+これらは弱い背景重力場でエネルギーがどこに届くかを調べた数値実験であり、**重力波の共振・蓄積・制御放出は未実証**である。
+
 各研究IDの検証状態と実行記録は[研究索引](results/research_index.csv)から追跡できる。
 
 ## 4. 研究ロードマップ — 98項目
@@ -114,7 +122,7 @@ GPH Laboratoryでは、98項目と保存済み30実験を静的HTMLで公開閲�
 
 ## 6. 参加・引用
 
-[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) で、物理的な誤り、既存研究、再現結果、否定的結果、改善提案を歓迎する。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md)。引用情報は [CITATION.cff](CITATION.cff) を参照し、可能なら対象コミットも明記する。
+[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) で、物理的な誤り、既存研究、再現結果、否定的結果、改善提案を歓迎する。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md)。引用情報は [CITATION.cff](CITATION.cff) を参照し、v0.6の引用には公開後に `git rev-parse 'v0.6^{commit}'` で取得した完全なコミットIDを併記する。他の版では対象のチェックアウトで `git rev-parse HEAD` を使う。
 
 ## 7. 研究資料
 

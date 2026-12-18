@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you reference this exploratory research, please cite the repository and the exact commit where possible."
+message: "If you reference this exploratory research, cite the repository, version and full commit ID. Resolve the release tag with git rev-parse 'v0.6^{commit}'."
 title: "Gravitational Prism Hypothesis (GPH)"
 type: software
+version: "0.6"
+date-released: "2026-12-18"
 authors:
   - given-names: Eugene
     family-names: Numata
