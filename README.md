@@ -1,6 +1,6 @@
 # 重力プリズム仮説 / Gravitational Prism Hypothesis (GPH)
 
-着想・提唱：ゆう（EugeneNumata）  
+着想・提唱：Eugene Numata  
 2026-12-18 | v0.5 予備研究ノート（AI支援による計算・文書化）
 
 **Status: exploratory hypothesis and synthetic-data sensitivity study; no experimental detection of terrestrial dispersion.**
