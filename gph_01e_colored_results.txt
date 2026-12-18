@@ -1,0 +1,25 @@
+Earth illustrative A = 1.56046927e-08 Hz
+Fixed SNR; Fisher sigma_A in Hz; inspiral amplitude f^(-7/6)
+band  white@20 colored@20 ratio  colored@100
+30-300: 10.8574 15.7857 1.45392 3.15715
+50-150: 46.5599 50.4095 1.08268 10.0819
+80-120: 388.646 390.502 1.00478 78.1004
+20-1000: 4.69053 10.4474 2.22733 2.08947
+30-1000: 7.57735 13.2589 1.74981 2.65178
+20-109.5: 10.1269 17.0056 1.67925 3.40113
+30-109.5: 21.8935 28.5213 1.30273 5.70426
+ISCO example: 20+20 Msun BBH = 109.92936896327679 Hz; 1.4+1.4 BNS = 1570.4195566182395 Hz
+Monte Carlo: band 30-300 Hz, design PSD; trials per injection and SNR 200
+SNR 10: sigma=31.5715 3sigma=94.7144 null_reject=0.075 detection_3sigma=0.790 recovered_std=54.1739
+SNR 20: sigma=15.7857 3sigma=47.3572 null_reject=0.055 detection_3sigma=0.810 recovered_std=16.5821
+SNR 50: sigma=6.31429 3sigma=18.9429 null_reject=0.040 detection_3sigma=0.810 recovered_std=6.54819
+SNR 100: sigma=3.15715 3sigma=9.47144 null_reject=0.060 detection_3sigma=0.850 recovered_std=3.31019
+Design PSD values (relative to 100Hz):
+20 222.71441553534962
+30 40.809462460682816
+50 5.266367860556787
+100 1.0
+200 0.42953572058295175
+300 0.6260026599908505
+1000 24.585697176087404
+Two independent detectors with equal SNR: differential A uncertainty = sqrt(2) times individual sigma (if all else fixed).
