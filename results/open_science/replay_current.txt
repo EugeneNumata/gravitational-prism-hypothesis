@@ -1,0 +1,28 @@
+40 input sizes and SHA-256 digests verified
+baseline-73bf9c12fd03 MATCH
+bench-27fe5bc3b2b7 MATCH
+bulk_response-55ab2358f1af MATCH
+clocks-2d7168c92388 MATCH
+compare-b27b2f5152a7 MATCH
+compare-dbfc9f6754c1 MATCH
+dispersion-3e5d5a9d148e MATCH
+earth-fef86a09b928 MATCH
+earth_tests-33afd0676a48 MATCH
+field-217626b129a0 differences: field.npz
+field-3d42247d74c3 differences: field.npz
+field-3e17c2f8eb67 differences: field.npz
+field-5d4e97a2e72c MATCH
+field-7b8e3eebbe24 differences: field.npz
+field-8c899e0e05c9 differences: field.npz
+field-fc2a31d94ed5 differences: field.npz
+guide-af43f608414e MATCH
+gw_power-755509853dc9 MATCH
+network-75a25c91be5e MATCH
+observed-5feb6ee1cfb5 MATCH
+population-ae2bbb4b6f1c MATCH
+ranking-c1ca7d039c7f MATCH
+resonance-97110b8bdee3 MATCH
+storage-16bc4ee407f9 differences: summary metrics, capacitor.csv
+storage-4b541c8c0d1a MATCH
+storage_scan-7e92e40e01cc MATCH
+structures-ed44f44baf7d MATCH

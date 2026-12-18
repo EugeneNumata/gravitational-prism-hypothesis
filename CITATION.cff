@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this exploratory research, please cite the repository and the exact commit where possible."
+title: "Gravitational Prism Hypothesis (GPH)"
+type: software
+authors:
+  - given-names: Eugene
+    family-names: Numata
+repository-code: "https://github.com/EugeneNumata/gravitational-prism-hypothesis"
+url: "https://github.com/EugeneNumata/gravitational-prism-hypothesis"
+abstract: "Exploratory research into gravitational-wave propagation, hypothetical wave storage, and energy harvesting. No artificial gravitational-wave storage or practical power generation has been demonstrated."
+keywords:
+  - gravitational waves
+  - wave propagation
+  - numerical simulation
+  - energy harvesting
+  - open science
