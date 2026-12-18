@@ -130,3 +130,9 @@ The additional energy-harvesting objective examines both direct wave storage and
 ## 9. オープンサイエンス / Open Science
 
 仮説・数式・コード・再現条件・否定的結果を可能な範囲で公開し、独立した検証、反証、批判、共同研究を歓迎する。公開の可否は第三者の権利と個人情報の保護を考慮する。再利用ライセンスは別途決定する。See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 10. 重力波エネルギーと時空への逆反応 / Gravitational-wave backreaction
+
+入射波の伝播、エネルギーの集中、背景曲率の変化が相互に作用する条件を研究する。一次の潮汐、短波平均に基づく二次の曲率源、非線形な真空初期値を個別に検証し、持続性には時間発展と安定性を要求する。[L01〜L10](docs/CURVATURE.md)
+
+Category L asks how concentrated gravitational radiation affects spacetime and its own propagation. The observables include relative acceleration, clock comparisons and curvature invariants. Self-confinement and controlled release remain open questions.

@@ -4,7 +4,7 @@
 
 着想・提唱：**Eugene Numata**  
 研究開始：2026-12-18  
-[English README](README.en.md) · [研究理念](RESEARCH_VISION.md) · [88研究項目](RESEARCH_BACKLOG_88.md) · [参加方法](CONTRIBUTING.md)
+[English README](README.en.md) · [研究理念](RESEARCH_VISION.md) · [98研究項目](RESEARCH_BACKLOG_98.md) · [参加方法](CONTRIBUTING.md)
 
 > 重力波を、観測する対象から利用可能なエネルギーへ変えられるか。
 >
@@ -65,9 +65,11 @@ flowchart TD
 - 別の保持実験では、方形殻が4形状中最大となり、48点/基準波長で約90 ms後に3.74%を保持した。64条件中、保持率10%と負荷への放出効率50%を同時に満たしたものは0件。単一モードQの採択も0件だった。[格子・境界・対照試験](docs/CAPACITOR_REVIEW_JA.md)
 - 共振棒の定常モデル（898.85 Hz、ひずみピーク10⁻²¹）では負荷出力4.79×10⁻²⁴ W。0.1 sチャープで取り出す量は1.30×10⁻²⁹ J。仮定した制御・冷却を含む定常収支は約−1.001 Wだった。[Phase IIの条件と収支](docs/PHASE_II_REVIEW_JA.md)
 
+- 100 Hzの単一偏極で、ひずみに対する潮汐曲率の指数は1、短波平均した背景の曲率源は2となった。真空のBrill波は初期制約を解き、崩壊と閉じ込めの時間発展は未検証。[時空曲率とGeon](docs/CURVATURE.md)
+
 各研究IDの検証状態と実行記録は[研究索引](results/research_index.csv)から追跡できる。
 
-## 4. 研究ロードマップ — 88項目
+## 4. 研究ロードマップ — 98項目
 
 | ID | 分野 | 件数 |
 |---|---|---:|
@@ -80,9 +82,10 @@ flowchart TD
 | G | 重力波応答材料 | 8 |
 | H | 時空・固有時間 | 10 |
 | I | 現実の物質応答・エネルギー変換（Phase II） | 14 |
-| | **合計** | **88** |
+| L | 非線形重力波と時空への逆反応 | 10 |
+| | **合計** | **98** |
 
-[全研究項目と3コア構成](RESEARCH_BACKLOG_88.md) 。88は研究候補の総数であり、完了数ではない。
+[全研究項目と3コア構成](RESEARCH_BACKLOG_98.md) 。98は研究候補の総数であり、完了数ではない。
 
 仮想装置に必要な物質応答を逆算する研究と、既知の物理で許される応答を計算する研究を並行する。ウェーバー・バー等の共振型検出器を基準とした吸収断面積、有限時間信号、電気負荷、制御・冷却を含む正味収支を検討する。仮想的な屈折率増幅は物理値と区別する。
 
@@ -103,7 +106,7 @@ python geometry.py
 
 保存ログ：[白色](gph_01e_results.txt) · [有色](gph_01e_colored_results.txt) · [幾何学](geometry_results.txt)。ライブラリのバージョンや実行環境により数値の末尾や最適化結果が異なる可能性がある。
 
-GPH Laboratoryでは、88項目と保存済み27実験を静的HTMLで公開閲覧できる。再計算は手元のPython環境で実行する。環境構築・データ復元・静的版の生成は[起動と再現手順](docs/LABORATORY.md)、入力の出典は[データと謝辞](docs/DATA_SOURCES.md)を参照。
+GPH Laboratoryでは、98項目と保存済み30実験を静的HTMLで公開閲覧できる。再計算は手元のPython環境で実行する。環境構築・データ復元・静的版の生成は[起動と再現手順](docs/LABORATORY.md)、入力の出典は[データと謝辞](docs/DATA_SOURCES.md)を参照。
 
 ## 6. 参加・引用
 
@@ -113,7 +116,7 @@ GPH Laboratoryでは、88項目と保存済み27実験を静的HTMLで公開閲�
 
 - [RESEARCH_VISION.md](RESEARCH_VISION.md) — 本来の研究目的・蓄積器・発電への展開
 - [RESEARCH_V0.5.md](RESEARCH_V0.5.md) — 初期公開時の研究ノート（原文保存）
-- [RESEARCH_BACKLOG_88.md](RESEARCH_BACKLOG_88.md) — A〜Iの研究候補
+- [RESEARCH_BACKLOG_98.md](RESEARCH_BACKLOG_98.md) — A〜IとLの研究候補
 - [RESEARCH_UPDATE_2026-12-18.md](RESEARCH_UPDATE_2026-12-18.md) — 次期研究の報告と限界
 - [GWOSC](https://gwosc.org/) — 公開重力波観測データ
 

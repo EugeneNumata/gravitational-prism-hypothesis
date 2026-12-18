@@ -1,0 +1,1 @@
+brill-030fc9de465b 0.308 {'initial_ADM_GM_over_c2_sigma': 0.14433251351758528, 'initial_center_Kretschmann_sigma4': 79.47093906238636, 'published_threshold_spread': 0.000344000000000122, 'collapse_evolution_performed': False}

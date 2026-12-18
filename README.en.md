@@ -4,7 +4,7 @@
 
 Concept and proposer: **Eugene Numata**  
 Research initiated: 2026-12-18  
-[日本語](README.md) · [Research vision](RESEARCH_VISION.md) · [Research backlog](RESEARCH_BACKLOG_88.md) · [Contributing](CONTRIBUTING.md)
+[日本語](README.md) · [Research vision](RESEARCH_VISION.md) · [Research backlog](RESEARCH_BACKLOG_98.md) · [Contributing](CONTRIBUTING.md)
 
 > Can gravitational waves be captured, stored as waves, released, and ultimately used as an energy resource?
 
@@ -42,9 +42,11 @@ The Fisher uncertainty is not a measured upper limit. The terrestrial estimate i
 - In a separate pulse experiment the square shell retained 3.74% at about 90 ms at 48 points per reference wavelength. None of 64 search conditions met the joint retention and release targets, or qualified for a single-mode Q. [Controls and grid dependence](docs/CAPACITOR_REVIEW_JA.md)
 - A resonant-bar model at 898.85 Hz and peak strain 10⁻²¹ delivered 4.79×10⁻²⁴ W to the load in steady state, with about −1.001 W net under assumed auxiliary loads. A 0.1 s chirp delivered 1.30×10⁻²⁹ J including ring-down. [Phase II and validity limits](docs/PHASE_II_REVIEW_JA.md)
 
+At 100 Hz, the linear tidal amplitude scaled with strain and the averaged Ricci source with its square. A separate Brill-wave benchmark solves the initial constraint. Collapse, stability and controlled storage remain open. [Curvature and geons](docs/CURVATURE.md)
+
 ## Roadmap
 
-The backlog contains 88 proposed tasks, not 88 completed experiments: 74 original tasks (A–H) and 14 proposed tasks (I) on physical coupling and energy harvesting. We will compare physical material response against hypothetical device requirements, explicitly separating numerical boosts from physical values. Resonant-mass detectors provide a benchmark for indirect energy transfer; absorption cross section, finite signal duration, electrical loading and net energy balance must be evaluated.
+The 98 research questions include the original 74 (A–H), 14 on physical coupling and energy harvesting (I), and 10 on nonlinear waves and backreaction (L). We will compare physical material response against hypothetical device requirements, explicitly separating numerical boosts from physical values. Resonant-mass detectors provide a benchmark for indirect energy transfer; absorption cross section, finite signal duration, electrical loading and net energy balance must be evaluated.
 
 ## Reproduce the public baseline
 
@@ -59,7 +61,7 @@ python gph_01e_colored.py --trials 200 --seed 20261218
 python geometry.py
 ```
 
-Logs: [white noise](gph_01e_results.txt), [colored noise](gph_01e_colored_results.txt), [geometry](geometry_results.txt). Numerical results can vary with software versions. The static laboratory lets readers browse 88 research items and 27 archived runs offline. The local Python laboratory supports new runs. See the [setup, export and replay instructions](docs/LABORATORY.md), [research index](results/research_index.csv) and [data credits](docs/DATA_SOURCES.md).
+Logs: [white noise](gph_01e_results.txt), [colored noise](gph_01e_colored_results.txt), [geometry](geometry_results.txt). Numerical results can vary with software versions. The static laboratory lets readers browse 98 research items and 30 archived runs offline. The local Python laboratory supports new runs. See the [setup, export and replay instructions](docs/LABORATORY.md), [research index](results/research_index.csv) and [data credits](docs/DATA_SOURCES.md).
 
 ## Participate and cite
 

@@ -1,6 +1,6 @@
 # GPH Laboratory / 再現と公開閲覧
 
-The laboratory has two entry points. The static edition works in a browser offline. The Python edition runs experiments on the researcher's computer. Both use the same 88-item research register. For attribution see [data sources](DATA_SOURCES.md). 日本語の研究項目は共通のIDで検索できる。
+The laboratory has two entry points. The static edition works in a browser offline. The Python edition runs experiments on the researcher's computer. Both use the same 98-item research register. For attribution see [data sources](DATA_SOURCES.md). 日本語の研究項目は共通のIDで検索できる。
 
 ## Read the archive / 保存結果を閲覧する
 
@@ -40,6 +40,9 @@ restore_inputs verifies byte lengths and SHA-256 for the 40 original products. F
 python -m experiments.run baseline
 python -m experiments.run gw_power
 python -m experiments.run bulk_response
+python -m experiments.run orders
+python -m experiments.run curvature
+python -m experiments.run brill
 ```
 
 The replay command uses [run-to-commit mappings](run_sources.csv) and verifies each saved source digest before recomputing. A full Git history is needed. Archived outputs are read in place and new outputs are compared in temporary directories. CSV and summary values are compared with relative tolerance 10⁻⁹ and zero absolute tolerance. Wall times are excluded. Figures are compared as decoded pixels, so different plotting stacks may produce a difference. The optional --current comparison instead uses today's engines. Differences from the historical formats are documented in the [release review](OPEN_SCIENCE_REVIEW.md).

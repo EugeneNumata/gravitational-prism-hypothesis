@@ -49,7 +49,7 @@ def export(destination):
 
         # Include the Markdown credit chain and pinned references in the offline copy.
         for relative in sorted(tracked):
-            if (relative.endswith(('.md', '.cff')) or relative.startswith('results/open_science/')
+            if (relative.endswith(('.md', '.cff')) or relative.startswith(('results/open_science/', 'results/curvature/'))
                     or relative in {'results/input_manifest.json', 'results/research_index.csv',
                                     'results/phase_ii/environment.txt', 'docs/run_sources.csv',
                                     'gph_01e_results.txt', 'gph_01e_colored_results.txt', 'geometry_results.txt'}):

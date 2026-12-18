@@ -1,0 +1,27 @@
+test_area_and_conservation (test_capacitor.Capacitor) ... ok
+test_brill_vacuum_and_convergence (test_curvature.Curvature) ... ok
+test_energy_and_clocks (test_curvature.Curvature) ... ok
+test_envelope_normalization (test_curvature.Curvature) ... ok
+test_interference_and_stress (test_curvature.Curvature) ... ok
+test_orders_and_frame_dependence (test_curvature.Curvature) ... ok
+test_pulse_and_weak_limit (test_curvature.Curvature) ... ok
+test_validation (test_curvature.Curvature) ... ok
+test_backlog (test_framework.Laboratory) ... ok
+test_chords (test_framework.Laboratory) ... ok
+test_dispersive_time_mode (test_framework.Laboratory) ... ok
+test_flux_and_convergence (test_framework.Laboratory) ... ok
+test_inverse_and_clocks (test_framework.Laboratory) ... ok
+test_reflecting_boundaries_and_source (test_framework.Laboratory) ... ok
+test_total_internal_reflection (test_framework.Laboratory) ... ok
+test_validation (test_framework.Laboratory) ... ok
+test_chirp_convergence_and_balance (test_phase_ii.CouplingTests) ... ok
+test_dimensions (test_phase_ii.CouplingTests) ... ok
+test_projection_and_causal_response (test_phase_ii.CouplingTests) ... ok
+test_resonance_and_load (test_phase_ii.CouplingTests) ... ok
+test_scattered_field_and_boost (test_phase_ii.CouplingTests) ... ok
+test_weak_stack (test_phase_ii.CouplingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.016s
+
+OK

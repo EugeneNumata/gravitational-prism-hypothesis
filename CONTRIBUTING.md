@@ -4,7 +4,7 @@ GPH welcomes reproducibility checks, criticism, corrections, negative results, a
 
 ## 報告方法 / How to contribute
 
-[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) に、以下を可能な範囲で記載してください。既存の研究ID（A01〜I14）があれば併記してください。
+[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) に、以下を可能な範囲で記載してください。既存の研究ID（A〜I、L01〜L10）があれば併記してください。
 
 - 研究ID・対象コミット / Research ID and commit
 - 問い・仮説・期待する結果 / Question, hypothesis and expected result
