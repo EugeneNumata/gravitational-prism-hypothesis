@@ -1,0 +1,10 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GPH Laboratory</title><link rel="stylesheet" href="/lab.css"></head><body>
+<header><div><strong>GPH Laboratory</strong><span>重力プリズム仮説</span></div><nav><a href="/report">研究報告</a><a href="/backlog">研究原表</a></nav></header>
+<main><section class="toolbar"><div id="cores" aria-label="研究コア"></div><input id="search" placeholder="ID・研究名を検索" aria-label="研究項目を検索"></section>
+<div class="layout"><aside><h2 id="listTitle">研究項目</h2><div id="items"></div></aside><article>
+<div class="meta" id="location"></div><h1 id="title">研究項目を読み込み中</h1><div id="tags"></div><div class="rule"></div>
+<h2>数式と検証範囲</h2><div class="formula" id="formula"></div><p id="note"></p><h3>成立条件と必要な検証技術</h3><p id="limits"></p><div id="refs"></div>
+<h2>実験条件</h2><label>実験<select id="family"></select></label><form id="parameters"></form><button class="run" id="run">この条件で計算</button><span role="status" id="notice"></span>
+<h2>実験結果</h2><div class="twocol"><label>表示する実行<select id="runs"></select></label><label>比較する実行<select id="other"></select></label></div><div id="result"></div>
+<section id="csvBox" hidden><h3>数値データ</h3><label>結果表<select id="csv"></select></label><div class="twocol"><label>横軸<select id="x"></select></label><label>縦軸<select id="y"></select></label></div><canvas id="chart" width="680" height="215" aria-label="結果表の折れ線グラフ"></canvas><div id="preview"></div></section>
+</article></div></main><script src="/lab.js"></script></body></html>
