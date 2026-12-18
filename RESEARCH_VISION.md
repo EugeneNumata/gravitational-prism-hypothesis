@@ -118,3 +118,15 @@ The Gravitational Prism Hypothesis (GPH), proposed by Eugene Numata, explores wh
 Using Earth as a natural test medium is an initial observational research direction, not the ultimate objective. The long-term program investigates the physical requirements for dispersion control, waveguiding, focusing, energy retention and controlled release, followed by an examination of possible effects on spacetime and relative proper time. Forward modeling and inverse requirements analysis are complementary approaches.
 
 No artificial gravitational-wave storage or time-control mechanism has been demonstrated in this project. Synthetic simulations, conditional models, theoretical results and observational evidence must remain distinct. Negative results and physical limits are valuable research outcomes.
+
+## 8. 追加到達目標：重力波エネルギーの利用 / Energy Harvesting
+
+重力波コンデンサーを中心に、重力波から有用なエネルギーを取り出せる物理的条件を調べる。波として直接保持する方式と、機械共振器を介して電気エネルギーへ変換する間接方式を別々に評価する。実用発電を達成したという主張ではない。
+
+入射流束、吸収断面積、有限時間の信号、変換損失、制御・冷却電力を考慮し、正味エネルギー収支と必要改善倍率を算出する。実在材料の物理値と数値実験用の仮想増幅は明確に区別する。
+
+The additional energy-harvesting objective examines both direct wave storage and indirect conversion through mechanical resonators. Practical power generation is not demonstrated. The project aims to quantify physical limits, required improvements and net energy balance.
+
+## 9. オープンサイエンス / Open Science
+
+仮説・数式・コード・再現条件・否定的結果を可能な範囲で公開し、独立した検証、反証、批判、共同研究を歓迎する。公開の可否は第三者の権利と個人情報の保護を考慮する。再利用ライセンスは別途決定する。See [CONTRIBUTING.md](CONTRIBUTING.md).
