@@ -61,3 +61,41 @@ def brill(out, seed_A):
                 initial_center_Kretschmann_sigma4=rows[2]['central_Kretschmann_sigma4'],
                 published_threshold_spread=np.ptp(list(published.values())),
                 collapse_evolution_performed=False)
+
+
+def orders(out, frequency_Hz, strain_peak):
+    """Single monochromatic plus polarization. No scalar-wave or pulse data."""
+    from gph.relativity_mat_core.curvature import perturbation_orders, ray_stress
+    f, h = frequency_Hz, strain_peak
+    omega = 2*np.pi*f
+    stress = ray_stress(f, h, [0., 0., 1.])
+    density = stress[0, 0]
+    tidal = omega**2*h/2
+    ricci = 8*np.pi*G*density/c**4
+    rows = [perturbation_orders(f, h*factor, 4096) for factor in np.logspace(-3, 3, 25)]
+    rows_grid = []
+    for samples in (64, 128, 256, 512, 1024, 2048, 4096):
+        row = perturbation_orders(f, h, samples)
+        rows_grid.append(dict(**row, tidal_relative_error=abs(row['tidal_peak_per_s2']/tidal-1),
+                             ricci_relative_error=abs(row['effective_R00_m2_inv']/ricci-1)))
+    records(out/'amplitude.csv', rows)
+    records(out/'convergence.csv', rows_grid)
+    records(out/'single_tensor.csv', [dict(mu=i, nu=j, T_upper_J_m3=stress[i,j],
+            effective_R_upper_m2_inv=8*np.pi*G*stress[i,j]/c**4)
+            for i in range(4) for j in range(4)])
+    frames = []
+    for beta in (-.5, 0., .5):
+        lower_velocity = np.array([-1.,0.,0.,beta])/np.sqrt(1-beta**2)
+        measured = lower_velocity @ stress @ lower_velocity
+        frames.append(dict(beta_z=beta, measured_density_J_m3=measured,
+                           energy_ratio=measured/density, doppler_squared=(1-beta)/(1+beta)))
+    records(out/'observers.csv', frames)
+    def slope(key):
+        log_h = np.log([r['peak_strain']/h for r in rows])
+        return np.polyfit(log_h, np.log([r[key]/rows[12][key] for r in rows]), 1)[0]
+    return dict(frequency_Hz=f, peak_plus_strain=h, wavelength_m=c/f,
+                flux_W_m2=c*density, density_J_m3=density, equivalent_kg_m3=density/c**2,
+                tidal_peak_per_s2=tidal, first_order_peak_m2_inv=tidal/c**2,
+                effective_R00_m2_inv=ricci, tidal_exponent=slope('first_order_peak_m2_inv'),
+                averaged_R00_exponent=slope('effective_R00_m2_inv'),
+                exact_vacuum_Ricci_m2_inv=0.)

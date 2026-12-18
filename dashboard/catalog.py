@@ -110,7 +110,7 @@ def items():
     from .curvature import candidates as curvature_candidates
     return result+candidates(STATES)+curvature_candidates(STATES)
 
-KIND_SOURCE = {"curvature":"experiments/curvature.py","brill":"experiments/curvature.py","bulk_response":"experiments/matter_conversion.py","gw_power":"experiments/matter_conversion.py","storage":"gph/wave_optics_engine/capacitor.py","storage_scan":"gph/wave_optics_engine/capacitor.py","earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
+KIND_SOURCE = {"orders":"experiments/curvature.py","curvature":"experiments/curvature.py","brill":"experiments/curvature.py","bulk_response":"experiments/matter_conversion.py","gw_power":"experiments/matter_conversion.py","storage":"gph/wave_optics_engine/capacitor.py","storage_scan":"gph/wave_optics_engine/capacitor.py","earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
  "baseline":"experiments/check_baseline.py","ranking":"gph/earth_gw_core/catalog.py",
  "population":"experiments/suite.py","observed":"gph/earth_gw_core/observation.py",
  "field":"gph/wave_optics_engine/helmholtz.py","bench":"experiments/suite.py",

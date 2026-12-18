@@ -60,3 +60,16 @@ class Curvature(unittest.TestCase):
         for change in ({'cycles':8.5}, {'half_angle_deg':0}, {'strain_peak':1}):
             with self.assertRaises(ValueError):
                 validate('curvature', change)
+
+    def test_orders_and_frame_dependence(self):
+        from gph.relativity_mat_core.curvature import perturbation_orders, ray_stress
+        f, h = 100., 1.e-21
+        a, b = [perturbation_orders(f, peak, 4096) for peak in (h, 10*h)]
+        self.assertAlmostEqual(b['first_order_peak_m2_inv']/a['first_order_peak_m2_inv'], 10.)
+        self.assertAlmostEqual(b['effective_R00_m2_inv']/a['effective_R00_m2_inv'], 100.)
+        self.assertLess(abs(a['equivalent_kg_m3']/5.88e-29-1), .001)
+        tensor = ray_stress(f, h, [0., 0., 1.])
+        self.assertLess(abs(a['density_J_m3']/tensor[0,0]-1), 1.e-6)
+        for beta in (-.5,.5):
+            u = np.array([-1.,0.,0.,beta])/np.sqrt(1-beta**2)
+            self.assertAlmostEqual((u @ tensor @ u)/tensor[0,0], (1-beta)/(1+beta))

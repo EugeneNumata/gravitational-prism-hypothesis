@@ -96,3 +96,22 @@ def sandwich(peak, frequency, cycles, steps_per_cycle=20):
                 relative_departure=abs(expansion/weak-1),
                 fluence_weak_J_m2=c**3*peak**2*integral/(16*np.pi*G*duration),
                 post_pulse_tidal_per_s2=0.)
+
+
+def perturbation_orders(frequency, peak, samples):
+    """Evaluate local TT observables by periodic second-order differences."""
+    dt = 1/(frequency*samples)
+    phase = np.arange(samples)*2*np.pi/samples
+    strain = peak*np.cos(phase)
+    previous = np.roll(strain, 1)
+    following = np.roll(strain, -1)
+    rate = (following-previous)/(2*dt)
+    second = (following+previous-2*strain)/dt**2
+    # A freely falling orthonormal tetrad, e_+ : e_+ = 2.
+    density = c**2*np.mean(rate**2)/(16*np.pi*G)
+    tidal = np.max(abs(second))/2
+    return dict(peak_strain=peak, samples_per_cycle=samples,
+                tidal_peak_per_s2=tidal, first_order_peak_m2_inv=tidal/c**2,
+                mean_flux_W_m2=c*density, density_J_m3=density,
+                equivalent_kg_m3=density/c**2,
+                effective_R00_m2_inv=8*np.pi*G*density/c**4)

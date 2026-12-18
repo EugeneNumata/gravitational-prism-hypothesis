@@ -15,6 +15,7 @@ from gph.earth_gw_core.observation import analyze
 from gph.relativity_mat_core.models import evaluate
 
 DEFAULTS={
+ "orders":{"frequency_Hz":100., "strain_peak":1.e-21},
  "curvature":{"frequency_Hz":100., "strain_peak":1.e-21, "half_angle_deg":5., "max_flux_gain":1.e4, "cycles":32},
  "brill":{"seed_A":-3.5090625},
  "bulk_response":{"frequency_Hz":100.,"loss_tangent":.001,"boost_factor":1.},
@@ -138,6 +139,9 @@ def compare(out,f,ppw):
 
 def run_experiment(kind,p,out):
     p=validate(kind,p); f=p.get("frequency_Hz",100.)
+    if kind=="orders":
+        from experiments.curvature import orders
+        return orders(out,**p)
     if kind=="curvature":
         from experiments.curvature import waves
         return waves(out,**p)
