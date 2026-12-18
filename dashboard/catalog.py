@@ -52,10 +52,10 @@ E05|compare|2|η_cone,η_spiral|円錐の2D断面と螺旋ストリップ。入�
 E06|structures|2|r_gold=r₀ φ_g^(−2θ/π)|黄金螺旋と等間隔螺旋の長さ・位相を比較。出力場の一般的優劣は未確定。
 E07|structures|2|max η(turns,width)|6組の離散探索。連続的な最適値や大域最適性は未確認。
 E08|compare|2|η_spiral−η_reference|この照明と寸法における対照比較。一般的な利点は未確定。
-F01|guide|3|dU/dt=ηP−U/τ|受動・線形・一定損失。積分解を保存。
+F01|storage|2|dU/dt=ηP−U/τ|4形状＋真空の時間発展。局所保存則、保持量、流出、吸収、仮想負荷での読み出しを記録。
 F02|guide|3|Q=2πfτ_E|エネルギー寿命で定義。仮定した周回損失からの計算。
 F03|resonance|2|∮k ds=2πm|環の駆動スペクトルを2格子で比較。線幅候補と自由減衰の固有寿命は別途検証が必要。
-F04|guide|2|τ_E=−t_rt/ln R_rt|R_rtは一周のエネルギー生存率。群速度cを仮定。
+F04|storage_scan|2|τ_E=−t_rt/ln R_rt|周回モデルの参考式。4形状の条件探索はパルスの1/e時刻・漏出率・放出効率を測る。
 F05|structures|3|P_drive∝|1+exp(iφ)|²|同振幅2源の線形駆動。入力源間の位相を掃引。
 F06|guide|2|u_ss=ηPτ/V_eff|仮定した容積と入力時の定常値。普遍的な最大値は未決定。
 F07|guide|1|χ=2GU/(Rc⁴)|逆反応の無次元目安。自己無撞着な時空の解は未取得。
@@ -108,7 +108,7 @@ def items():
                            note=note,source=KIND_SOURCE[family],refs={n:URLS[n] for n in REFS[group]}))
     return result
 
-KIND_SOURCE = {"earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
+KIND_SOURCE = {"storage":"gph/wave_optics_engine/capacitor.py","storage_scan":"gph/wave_optics_engine/capacitor.py","earth":"gph/earth_gw_core/prem.py","earth_tests":"gph/earth_gw_core/diagnostics.py",
  "baseline":"experiments/check_baseline.py","ranking":"gph/earth_gw_core/catalog.py",
  "population":"experiments/suite.py","observed":"gph/earth_gw_core/observation.py",
  "field":"gph/wave_optics_engine/helmholtz.py","bench":"experiments/suite.py",

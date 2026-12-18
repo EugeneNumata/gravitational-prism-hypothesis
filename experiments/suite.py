@@ -15,7 +15,8 @@ from gph.earth_gw_core.observation import analyze
 from gph.relativity_mat_core.models import evaluate
 
 DEFAULTS={
- "resonance":{"ppw":12},"baseline":{},"population":{"seed":20261218,"samples":256},
+ "storage":{"frequency_Hz":100.,"delta_n":.4,"loss_per_L0":.02,"scale":1.,"ppw":12,"boundary":"sponge"},
+ "storage_scan":{},"resonance":{"ppw":12},"baseline":{},"population":{"seed":20261218,"samples":256},
  "earth_tests":{"frequency_Hz":100.},"structures":{"frequency_Hz":100.,"ppw":12,"turns":1.15},
  "network":{"frequency_Hz":100.},
  "earth":{"ra_deg":197.4504,"dec_deg":-23.3815,"gps":1187008882.43},
@@ -41,6 +42,11 @@ def validate(kind,changes):
         if key in p and (type(p[key]) not in (int,float) or not lo<=p[key]<=hi or
                          (type(defaults[key]) is int and type(p[key]) is not int)):
             raise ValueError(f"{key} must be within [{lo},{hi}] and match the input type")
+    if kind=="storage":
+        if not 0<=p["loss_per_L0"]<=.3 or not .5<=p["scale"]<=1.2 or p["ppw"] not in (8,12,16,20,24,28,32):
+            raise ValueError("loss in [0,0.3], scale in [0.5,1.2], ppw a multiple of 4")
+        if p["boundary"] not in ("sponge","wide_sponge","reflecting"): raise ValueError("unknown outer boundary")
+    if kind=="field" and 0<p["beam_width_L"]<1/p["ppw"]: raise ValueError("beam narrower than one cell")
     if "boundary_y" in p and p["boundary_y"] not in ("periodic","hard","soft"): raise ValueError("unknown boundary")
     if "shape" in p and p["shape"] not in NAMES: raise ValueError("unknown shape")
     if "law" in p and p["law"] not in ("constant","inverse_square","lorentz","peters_sheet"): raise ValueError("unknown dispersion law")
@@ -125,6 +131,12 @@ def compare(out,f,ppw):
 
 def run_experiment(kind,p,out):
     p=validate(kind,p); f=p.get("frequency_Hz",100.)
+    if kind=="storage":
+        from gph.wave_optics_engine.capacitor import explore
+        return explore(out,**p)
+    if kind=="storage_scan":
+        from gph.wave_optics_engine.capacitor import sweep
+        return sweep(out)
     if kind=="resonance":
         from gph.wave_optics_engine.ring import measure
         return measure(out,p["ppw"])
