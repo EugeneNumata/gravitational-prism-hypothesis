@@ -37,10 +37,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.send((HERE/path).read_bytes(),mimetypes.guess_type(path)[0]+"; charset=utf-8")
         if path=="api/lab":
             return self.send(dict(items=items(),defaults=DEFAULTS,states=STATES,runs=history()))
-        if path=="tests": return self.send((ROOT/"results/tests.log").read_bytes(),"text/plain; charset=utf-8")
+        if path=="tests": return self.send((ROOT/"results/phase_ii/tests.txt").read_bytes(),"text/plain; charset=utf-8")
         if path.startswith("source/") and path[7:] in KIND_SOURCE:
             return self.send((ROOT/KIND_SOURCE[path[7:]]).read_bytes(),"text/plain; charset=utf-8")
-        reports={"capacitor":"CAPACITOR_REVIEW_JA.md","negative":"E05_E08_NEGATIVE_RESULT.md"}
+        reports={"phase-ii":"PHASE_II_REVIEW_JA.md","phase-ii-register":"PHASE_II_REGISTER.md","capacitor":"CAPACITOR_REVIEW_JA.md","negative":"E05_E08_NEGATIVE_RESULT.md"}
         if path in reports: return self.send((ROOT/"docs"/reports[path]).read_bytes(),"text/plain; charset=utf-8")
         if path=="report":
             return self.send((ROOT/"docs/REVIEW_JA.md").read_bytes(),"text/plain; charset=utf-8")

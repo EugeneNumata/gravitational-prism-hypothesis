@@ -1,0 +1,2 @@
+# Additional dependency for the physical-coupling branch; use with results/environment.txt
+mpmath==1.3.0

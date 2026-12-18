@@ -15,10 +15,10 @@ from pathlib import Path
 class Laboratory(unittest.TestCase):
     def test_backlog(self):
         data=items()
-        for core,n in [('Earth GW',20),('Wave Optics',36),('Relativity & Materials',18)]:
+        for core,n in [('Earth GW',20),('Wave Optics',36),('Relativity & Materials',32)]:
             self.assertEqual(sum(i['core']==core for i in data),n)
         self.assertTrue(all(i['kind'] in DEFAULTS for i in data))
-        self.assertEqual(len({i['id'] for i in data}),74)
+        self.assertEqual(len({i['id'] for i in data}),88)
 
     def test_chords(self):
         for sine in (1.,0.,-1e-7,-.8,-1.):

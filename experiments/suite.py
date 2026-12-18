@@ -15,6 +15,8 @@ from gph.earth_gw_core.observation import analyze
 from gph.relativity_mat_core.models import evaluate
 
 DEFAULTS={
+ "bulk_response":{"frequency_Hz":100.,"loss_tangent":.001,"boost_factor":1.},
+ "gw_power":{"drive_Hz":898.85,"strain_peak":1e-21,"intrinsic_Q":1e6,"load_ratio":1.,"control_W":.001,"cooling_W":1.,"burst_s":.1},
  "storage":{"frequency_Hz":100.,"delta_n":.4,"loss_per_L0":.02,"scale":1.,"ppw":12,"boundary":"sponge"},
  "storage_scan":{},"resonance":{"ppw":12},"baseline":{},"population":{"seed":20261218,"samples":256},
  "earth_tests":{"frequency_Hz":100.},"structures":{"frequency_Hz":100.,"ppw":12,"turns":1.15},
@@ -38,6 +40,7 @@ def validate(kind,changes):
             "samples":(16,2048),"half_width_m":(.01,1e10),"strain_peak":(1e-30,1e-10),"ra_deg":(0,360),
             "dec_deg":(-90,90),"gps":(0,2e9),"turns":(.2,4.),"radius_L":(.3,2.),"half_width_L":(.1,1),
             "scatter":(0,.1),"seed":(0,2**32-1)}
+    ranges.update(boost_factor=(0.,1e19),cooling_W=(0.,1e6),drive_Hz=(40,1500),intrinsic_Q=(1e4,1e8),load_ratio=(0.,100.),control_W=(0.,1e6),burst_s=(.02,1.),loss_tangent=(0.,.1))
     for key,(lo,hi) in ranges.items():
         if key in p and (type(p[key]) not in (int,float) or not lo<=p[key]<=hi or
                          (type(defaults[key]) is int and type(p[key]) is not int)):
@@ -131,6 +134,12 @@ def compare(out,f,ppw):
 
 def run_experiment(kind,p,out):
     p=validate(kind,p); f=p.get("frequency_Hz",100.)
+    if kind=="bulk_response":
+        from experiments.matter_conversion import propagation
+        return propagation(out,**p)
+    if kind=="gw_power":
+        from experiments.matter_conversion import receiver
+        return receiver(out,**p)
     if kind=="storage":
         from gph.wave_optics_engine.capacitor import explore
         return explore(out,**p)
