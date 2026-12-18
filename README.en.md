@@ -10,6 +10,8 @@ Research initiated: 2026-12-18
 
 **Status: exploratory hypothesis and numerical studies. No artificial gravitational-wave storage, controlled release, practical power generation or time control has been demonstrated.** This is not a peer-reviewed paper. AI assistance is used in mathematical organization, software development and documentation.
 
+**Phase IV — Gravitational-wave focusing by distributed masses** · [Report in Japanese](docs/PHASE_IV_REVIEW_JA.md) · [Comparison figure](results/phase_iv/comparison.png) · [Numerical results and run logs](results/phase_iv/)
+
 ## Research vision
 
 GPH explores whether gravitational-wave propagation could be controlled in ways analogous to optical dispersion, focusing, waveguiding and resonance. Its central concept is a hypothetical **Gravitational-Wave Capacitor**: an energy reservoir intended to capture, retain and release gravitational waves as waves. The name describes a desired function, not an established mechanism or an electrical capacitor.
