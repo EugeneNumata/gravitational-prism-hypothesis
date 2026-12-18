@@ -1,0 +1,19 @@
+{
+  "delta_n_phys": {
+    "real": -1.4844791044687313e-21,
+    "imag": 1.4844791044687314e-24
+  },
+  "boost_factor": 1.0,
+  "delta_n_sim": {
+    "real": -1.4844791044687313e-21,
+    "imag": 1.4844791044687314e-24
+  },
+  "delta_n_required": {
+    "real": 0.15,
+    "imag": 0.0
+  },
+  "required_improvement": 1.0104549437476828e+20,
+  "ratio_status": "defined",
+  "model_validity": "flat local background, isotropic TT response, linear strain, normal incidence, homogeneous bulk",
+  "provenance": "Corning HPFS datasheet shear; Thorne eq 5.74; assumed Kelvin-Voigt viscosity"
+}

@@ -1,0 +1,10 @@
+theory,variable,value,output,result
+Minter Eq 45,omega_over_rolloff,0.1,hypothetical_reflectivity,0.9900990099009901
+Minter Eq 45,omega_over_rolloff,1.0,hypothetical_reflectivity,0.5
+Minter Eq 45,omega_over_rolloff,10.0,hypothetical_reflectivity,0.009900990099009901
+Minter Eq 48,frequency_Hz,100.0,minimum_lateral_size_m,2997924.58
+Minter Eq 48,frequency_Hz,898.85,minimum_lateral_size_m,333528.90693664126
+Minter Eq 48,frequency_Hz,10000000000.0,minimum_lateral_size_m,0.0299792458
+"unitary Fermi gas, natural units",number_density_ratio_fixed_mass,0.5,kappa_relative_to_reference,0.5
+"unitary Fermi gas, natural units",number_density_ratio_fixed_mass,1.0,kappa_relative_to_reference,1.0
+"unitary Fermi gas, natural units",number_density_ratio_fixed_mass,2.0,kappa_relative_to_reference,2.0

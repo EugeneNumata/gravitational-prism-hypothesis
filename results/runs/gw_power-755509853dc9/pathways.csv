@@ -1,0 +1,4 @@
+path,incident_reference_W,quantity,value_W,interpretation
+"direct, one metre of silica (ideal infinite slab)",0.23054898865606632,reflected_W_scaled_to_same_area,2.762201039893134e-56,"Plane-wave flux scaled by 1.8 m2; finite-device capture, retention and retrieval undetermined."
+"indirect, bar with resistive readout",0.23054898865606632,gross_load_W,4.785002191759557e-24,Coherent steady-state circuit model.
+"indirect, after overhead",0.23054898865606632,net_W,-1.001,Subtracts the specified continuous auxiliary power.

@@ -1,0 +1,20 @@
+test_area_and_conservation (test_capacitor.Capacitor) ... ok
+test_backlog (test_framework.Laboratory) ... ok
+test_chords (test_framework.Laboratory) ... ok
+test_dispersive_time_mode (test_framework.Laboratory) ... ok
+test_flux_and_convergence (test_framework.Laboratory) ... ok
+test_inverse_and_clocks (test_framework.Laboratory) ... ok
+test_reflecting_boundaries_and_source (test_framework.Laboratory) ... ok
+test_total_internal_reflection (test_framework.Laboratory) ... ok
+test_validation (test_framework.Laboratory) ... ok
+test_chirp_convergence_and_balance (test_phase_ii.CouplingTests) ... ok
+test_dimensions (test_phase_ii.CouplingTests) ... ok
+test_projection_and_causal_response (test_phase_ii.CouplingTests) ... ok
+test_resonance_and_load (test_phase_ii.CouplingTests) ... ok
+test_scattered_field_and_boost (test_phase_ii.CouplingTests) ... ok
+test_weak_stack (test_phase_ii.CouplingTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.610s
+
+OK
