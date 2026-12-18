@@ -1,0 +1,3 @@
+H1: altitude=-62.0975 deg; L=11260.677 km; A=1.38209375e-08 Hz
+L1: altitude=-46.8285 deg; L=9292.854 km; A=1.14057051e-08 Hz
+V1: altitude=+17.3408 deg; L=0.000 km; A=0.00000000e+00 Hz

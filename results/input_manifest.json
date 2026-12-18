@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/",
+    "file": "catalog.json",
+    "bytes": 20950,
+    "sha256": "23492954554aac562906cd0d84356be599760e400ac65f50d3d814ec7a856a3d"
+  },
+  {
+    "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3",
+    "file": "GW170814.json",
+    "bytes": 17388,
+    "sha256": "01d25d55e607d16ef32c95cb8672dc5c99fd452d06e61c0e48d17594f5809d20"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW150914_GWTC-1.hdf5",
+    "file": "GW150914_GWTC-1.hdf5",
+    "bytes": 7026464,
+    "sha256": "21fc54453e73df01340fcfe11fa69972699e68f4196a04fbb04e5e8907e874cb"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW150914_PSDs.dat",
+    "file": "GWTC1_GW150914_PSDs.dat",
+    "bytes": 312864,
+    "sha256": "bc8b5bb42143e254d35c5403ca221b8594f07a49de5eae807a69f96628a05787"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW150914_CalEnv.tar.gz",
+    "file": "GWTC1_GW150914_CalEnv.tar.gz",
+    "bytes": 445826,
+    "sha256": "7270b98c021ca8882a15560c936659d70d22ca990f59bbb232d36ba33aff249a"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW151012_GWTC-1.hdf5",
+    "file": "GW151012_GWTC-1.hdf5",
+    "bytes": 4477824,
+    "sha256": "a76bd0943e88c1f3c9ad1da89e90b0b08c4db835412a0c06fa807f83cd3a5d39"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW151012_PSDs.dat",
+    "file": "GWTC1_GW151012_PSDs.dat",
+    "bytes": 312864,
+    "sha256": "9d0874d372e48b584c1f9d58b28d795ae0c7702804019d5028fcf2e7c4592d20"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW151012_CalEnv.tar.gz",
+    "file": "GWTC1_GW151012_CalEnv.tar.gz",
+    "bytes": 441469,
+    "sha256": "2f61c10236f62cd7245a8cc25e218ec54c5060e01f2426166e1d1c3aceed2686"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW151226_GWTC-1.hdf5",
+    "file": "GW151226_GWTC-1.hdf5",
+    "bytes": 10603104,
+    "sha256": "03aa4afaba1ce0de82d5f32b4f4e2f48129da797990cb5ae70fe98d09b3e4a23"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW151226_PSDs.dat",
+    "file": "GWTC1_GW151226_PSDs.dat",
+    "bytes": 312864,
+    "sha256": "6ce3cfcd1f02d46b8cd16920ee0a8ddec1843bfb1447a2fb163a1d16c9a8779c"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW151226_CalEnv.tar.gz",
+    "file": "GWTC1_GW151226_CalEnv.tar.gz",
+    "bytes": 441007,
+    "sha256": "cdecab19d29b8f9742713888ea4d948d0a27a6cab5915268810d710eb4b79059"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170104_GWTC-1.hdf5",
+    "file": "GW170104_GWTC-1.hdf5",
+    "bytes": 10868864,
+    "sha256": "f1f7d4f3bcf82d684d2d4726ae78f139338a4bbef883d542c6f7a907ca4b34d5"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170104_PSDs.dat",
+    "file": "GWTC1_GW170104_PSDs.dat",
+    "bytes": 156464,
+    "sha256": "de6f1dec487a8841d886eec37f156af591cdf256803816c1c3149aaee22d85bb"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170104_CalEnv.tar.gz",
+    "file": "GWTC1_GW170104_CalEnv.tar.gz",
+    "bytes": 4517,
+    "sha256": "b10767abcf538a04f9cfab3661f2a637ea6205d1718d8021659ef82f390e6eb9"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170608_GWTC-1.hdf5",
+    "file": "GW170608_GWTC-1.hdf5",
+    "bytes": 3051584,
+    "sha256": "df0f40affbf6b47dcffebdd02378e6125c95d45427c559b74a31108f781e9e3e"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170608_PSDs.dat",
+    "file": "GWTC1_GW170608_PSDs.dat",
+    "bytes": 625664,
+    "sha256": "4981150170db5c16c104f831e7ca8b93b892c5ba0358723c0fa8268fbdbce91c"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170608_CalEnv.tar.gz",
+    "file": "GWTC1_GW170608_CalEnv.tar.gz",
+    "bytes": 4335,
+    "sha256": "5b43f15eeeec3fc8863ec0f76db9b6fe0f263d3d8a8649dc0503a5c2f7eb3649"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170729_GWTC-1.hdf5",
+    "file": "GW170729_GWTC-1.hdf5",
+    "bytes": 6724624,
+    "sha256": "06e52554da4420628e99fb8ed4ccfa52cf9d155da4b33ea03010f623d4979392"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170729_PSDs.dat",
+    "file": "GWTC1_GW170729_PSDs.dat",
+    "bytes": 212704,
+    "sha256": "99e8649e8a0dff1e959a0026dbc3ba27006c06ab9795ba1e0535e34824e5e077"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170729_CalEnv.tar.gz",
+    "file": "GWTC1_GW170729_CalEnv.tar.gz",
+    "bytes": 5395,
+    "sha256": "173945bc11a2570c59e2ca5a27f490dd334d4531e231693fff88d6dafa5a98ed"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170809_GWTC-1.hdf5",
+    "file": "GW170809_GWTC-1.hdf5",
+    "bytes": 7691264,
+    "sha256": "81d52d26697a0b49e75d16e8fee2008f894b6f00fb60edf541604ba29c3322b5"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170809_PSDs.dat",
+    "file": "GWTC1_GW170809_PSDs.dat",
+    "bytes": 212704,
+    "sha256": "599bfc285b0e7b7dd97e8045a473638682c19171a471c815b4caca7222d1326e"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170809_CalEnv.tar.gz",
+    "file": "GWTC1_GW170809_CalEnv.tar.gz",
+    "bytes": 5359,
+    "sha256": "53376e1a849df719297b86fd69691dffe91c924e5595d02b3710d1187fecf63b"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170814_GWTC-1.hdf5",
+    "file": "GW170814_GWTC-1.hdf5",
+    "bytes": 10151504,
+    "sha256": "bf83e69f19aa24cffbaaa3a543928a398e3952543bf01e710cda0a61564f98c2"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170814_PSDs.dat",
+    "file": "GWTC1_GW170814_PSDs.dat",
+    "bytes": 212704,
+    "sha256": "8f61c49c5c219f9c444d8c127b6db2f94ffc199c82b9e4deed8a0c82007d33a4"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170814_CalEnv.tar.gz",
+    "file": "GWTC1_GW170814_CalEnv.tar.gz",
+    "bytes": 5388,
+    "sha256": "062abde117a7937cd8ef9cefee26205a3e3722132111f2340cc0bd59a335856b"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170817_GWTC-1.hdf5",
+    "file": "GW170817_GWTC-1.hdf5",
+    "bytes": 2520704,
+    "sha256": "eff59472991bb0f0fa8c1e58057093ce07b82eb4c112364e3578ba16fe54eca9"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170817_PSDs.dat",
+    "file": "GWTC1_GW170817_PSDs.dat",
+    "bytes": 13861968,
+    "sha256": "93460c6113ac594e43cd01ce91c695108aaf0031bc1e05648cc090214b23578a"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170817_CalEnv.tar.gz",
+    "file": "GWTC1_GW170817_CalEnv.tar.gz",
+    "bytes": 6038,
+    "sha256": "369fbf27077cd6c3011412cdfbb32e5181542b32f5df39fe50401f6e28a47c04"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170818_GWTC-1.hdf5",
+    "file": "GW170818_GWTC-1.hdf5",
+    "bytes": 3470304,
+    "sha256": "aac3405c296104525a879019c7e289089a3857a2e1468801fd4b60b243b05c3f"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170818_PSDs.dat",
+    "file": "GWTC1_GW170818_PSDs.dat",
+    "bytes": 213536,
+    "sha256": "a93dece122837a30c3814b5395d6c715052a0ef5d2f68ebdcd79259f02720238"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170818_CalEnv.tar.gz",
+    "file": "GWTC1_GW170818_CalEnv.tar.gz",
+    "bytes": 5622,
+    "sha256": "b6c245ed6e7bc6f56d8f25a8bfadb782f1f826565ef660927d74dbc00d4d1009"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0157/P1800370/005/GW170823_GWTC-1.hdf5",
+    "file": "GW170823_GWTC-1.hdf5",
+    "bytes": 5222784,
+    "sha256": "a29e0a2c1cc7cf6fddf20519295e305dda69c7c187fc1c69e8175e7832895755"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/GWTC1_GW170823_PSDs.dat",
+    "file": "GWTC1_GW170823_PSDs.dat",
+    "bytes": 156464,
+    "sha256": "718508080b27ede722b7626564f94e2eefba844e77188566ea976e057a5b46c2"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/GWTC1_GW170823_CalEnv.tar.gz",
+    "file": "GWTC1_GW170823_CalEnv.tar.gz",
+    "bytes": 4523,
+    "sha256": "b3302fb13c308141cff84db820374bdf748af50c5ac822f3efac06cc44bca066"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900011/001/README.txt",
+    "file": "P1900011.txt",
+    "bytes": 6069,
+    "sha256": "3730389fc861ba3464333bf88fb9d1ab0bdf67dc8914e538e30903760bedda43"
+  },
+  {
+    "url": "https://dcc.ligo.org/public/0158/P1900040/001/README.txt",
+    "file": "P1900040.txt",
+    "bytes": 2292,
+    "sha256": "98d16f237050ab16df65219689b49254519d3413ab06329466ac4cbccf8ce61d"
+  },
+  {
+    "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    "file": "strain_H1.hdf5",
+    "bytes": 1033247,
+    "sha256": "3989e7996a78176d884ca730c972ad56d9608b33577b017ec4c418ffb11a6b55"
+  },
+  {
+    "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    "file": "strain_L1.hdf5",
+    "bytes": 1038199,
+    "sha256": "73d689127cc299922c1e5be6737a278a5899a90130cfa1f5983b6918f43ee839"
+  },
+  {
+    "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/V-V1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+    "file": "strain_V1.hdf5",
+    "bytes": 1037252,
+    "sha256": "0c17306f8e5f0003c59588b47f533f35b70c8edd200d1f29750b9c4c407846d2"
+  }
+]

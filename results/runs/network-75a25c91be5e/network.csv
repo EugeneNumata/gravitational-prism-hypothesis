@@ -1,0 +1,4 @@
+layout,rank,smallest_response,noiseless_strain_error
+line,1,0.0,3e-22
+tetra,2,0.9960589744548912,3.791134901063443e-37
+square,2,1.4086401105975435,2.1843819592361423e-37

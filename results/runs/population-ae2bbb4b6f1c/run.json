@@ -1,0 +1,66 @@
+{
+  "id": "population-ae2bbb4b6f1c",
+  "research_id": null,
+  "experiment": "population",
+  "inputs": {
+    "seed": 20261218,
+    "samples": 256
+  },
+  "seed": 20261218,
+  "utc": "2026-12-18T07:35:00.549503+00:00",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "precision": "float64 / complex128",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "h5py": "3.14.0",
+    "matplotlib": "3.9.4",
+    "lalsuite": "7.26.4",
+    "pyerfa": "2.0.1.5"
+  },
+  "source_sha256": {
+    "gph/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gph/common/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gph/common/constants.py": "cdc0624143f95da793fad938a954dc68e591c8da9a78b309cc01d6fb28986ea9",
+    "gph/common/coordinates.py": "5c1b4a14b1bc130d0ff19daf6eb80ce18fc91b966d47e26520a7649e16fcda55",
+    "gph/common/experiment.py": "e8856000740be8c674cc12dc203a091e5e2cc674326fbddcc79a6b1fe394a36c",
+    "gph/common/units.py": "3c1c47cda56ca5f362f86e45deb69dfe09525e84d09a2bcce1b00c0031d65bf4",
+    "gph/earth_gw_core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gph/earth_gw_core/catalog.py": "fe8693ac2a1c04d6b03c7338b27b3867d19fdc60da9dd0de37e5014507af017b",
+    "gph/earth_gw_core/diagnostics.py": "c6afa28990a36f3c218abdf6f0df02904bce41f62c9899d0e8d13ced5dd6342b",
+    "gph/earth_gw_core/fetch_inputs.py": "953ce909ecf72b7e52599da1a028729c89c7c8b6b6c7f453047d89b6cee1a745",
+    "gph/earth_gw_core/observation.py": "b90ad53f0aaee020235697e1608c5af8a4358e04973aa0caec1172875dd304fc",
+    "gph/earth_gw_core/prem.py": "a5be526d7150a5e36169c2406fd285e18bfd1e3c9f4e5d14323f816f1c2de889",
+    "gph/relativity_mat_core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gph/relativity_mat_core/models.py": "b319fb502296f3ea23bbc5633a68ef9b14370c2547af87246a23ec61803d4cce",
+    "gph/relativity_mat_core/network.py": "1e8cffd5952b9c037bb161142b2579e2faf0bd56fe08f94b5e69346882588fbd",
+    "gph/wave_optics_engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gph/wave_optics_engine/auxiliary.py": "3800f354f4bcf67551294876f76744e1e3065ed45374415613db7ab72a675d71",
+    "gph/wave_optics_engine/design.py": "ab448ce6c2ace2f4dbca62078e229f0ab62e4ead6c0fa0e21b945daa716f65be",
+    "gph/wave_optics_engine/helmholtz.py": "3059950b1880efdba559a3ef37a5a104555fd3538570337aa88c044cc80e6e8e",
+    "gph/wave_optics_engine/ring.py": "641d6452f89e3c3e3a236db0aa29de0d57006b2f0e5cd19dfb61ec1d17bd8b68",
+    "gph/wave_optics_engine/shapes.py": "0c3517c8f6f6a44c1fffb64110d84538004abee68e3eba2ebacec062b3331fec",
+    "gph/wave_optics_engine/time_domain.py": "f73b3adb3c890bf916c9a078ff1bdd64c5ba66ccd2dc4698d961ae73f5e799ee",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/check_baseline.py": "9765e1d1a7353b64b2116300692c1e085ad9c106b6ed60b1935fdb71665d5d23",
+    "experiments/index.py": "6cb8849d5c83e4e8ee35ed6f5164865970bd11da8a554cd37cc0e36690b95564",
+    "experiments/review_runs.py": "ae0aa4e445632ca59d92267e0e1206669ea2ad6a0c0effc1480fa41e2ac41860",
+    "experiments/run.py": "be1097e9a8ea24a8858b7fd5bf86b32dcddb8da3201bf07d72db5df691d3bccd",
+    "experiments/suite.py": "e004ab89b6da66b165fbb9aedd444381676bfc62e329c693331d6e10d3f6654d"
+  },
+  "git_head": "e1d315ce80a12f5f535e2919bc64c45d32d9bade",
+  "metrics": {
+    "independent_events": 11,
+    "forecast_Q": 5.565131005466019e-10,
+    "target_parameter": "common scale on PREM A"
+  },
+  "outcome": "completed",
+  "elapsed_s": 0.26463045900000104,
+  "artifacts": [
+    "events.csv",
+    "pairs.csv",
+    "precision.csv"
+  ]
+}

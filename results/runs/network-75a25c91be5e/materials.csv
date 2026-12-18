@@ -1,0 +1,4 @@
+label,rho_kg_m3,elastic_modulus_Pa,illustrative_sound_speed_m_s,thin_dust_extrapolation_delta_n
+elastic example,7800,200000000000.0,5063.696835418333,8.285533126090249e-12
+dense example,19300,400000000000.0,4552.514536059854,2.0501383247889974e-11
+fluid example,1000,0,0.0,1.0622478366782369e-12

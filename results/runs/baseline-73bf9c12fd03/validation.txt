@@ -1,0 +1,7 @@
+geometry identical archived stdout: True
+gph_01e identical archived stdout: True
+gph_01e_colored identical archived stdout: True
+Independent weighted projection: bandwidth ratio, PSD inflation (%) 35.79561409611325 45.39178380348514
+H1 independent ray intersection (km) 11260.676711251572
+L1 independent ray intersection (km) 9292.854270028982
+V1 independent ray intersection (km) 0.0

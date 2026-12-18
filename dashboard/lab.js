@@ -45,7 +45,7 @@ function refreshHistory(){
  if(item.preset.shape){let found=runList.find(r=>r.inputs.shape===item.preset.shape);if(found)$('runs').value=found.id;else $('runs').selectedIndex=-1}
  result();
 }
-const format=v=>typeof v==='number'?Number(v.toPrecision(7)).toString():v===undefined?'—':String(v);
+const format=v=>typeof v==='number'?Number(v.toPrecision(7)).toString():v===undefined||v===null?'—':String(v);
 function flatten(obj,prefix=''){let out={};for(const [k,v] of Object.entries(obj||{})){if(v&&typeof v==='object'&&!Array.isArray(v))Object.assign(out,flatten(v,prefix+k+'.'));else out[prefix+k]=v}return out}
 function table(rows){let t=node('table');rows.forEach((r,i)=>{let tr=node('tr');r.forEach(v=>tr.append(node(i===0?'th':'td',v)));t.append(tr)});return t}
 function result(){
@@ -84,4 +84,4 @@ $('run').onclick=async()=>{
  }catch(e){$('notice').textContent=e.message}finally{busy=false;$('run').disabled=false}
 };
 $('search').oninput=()=>list(true);$('family').onchange=parameters;$('runs').onchange=result;$('other').onchange=result;$('csv').onchange=preview;$('x').onchange=$('y').onchange=chart;
-fetch('/api/lab').then(r=>r.json()).then(d=>{lab=d;cores();selectItem(lab.items.find(i=>i.id===location.hash.slice(1))||lab.items[0])}).catch(e=>{$('title').textContent='読み込みに失敗しました。'+e.message});
+fetch('/api/lab').then(r=>r.json()).then(d=>{lab=d;cores();selectItem(lab.items.find(i=>i.id===location.hash.slice(1))||lab.items.find(i=>i.id==='F01'))}).catch(e=>{$('title').textContent='読み込みに失敗しました。'+e.message});
