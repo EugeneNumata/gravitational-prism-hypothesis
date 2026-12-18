@@ -1,0 +1,25 @@
+{
+  "python": "3.9.6",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "random_seed": null,
+  "radial_orders": [
+    10,
+    16
+  ],
+  "spectral_orders": [
+    56,
+    64
+  ],
+  "packet_orders": [
+    14,
+    20
+  ],
+  "packet_sidebands": [
+    18,
+    24
+  ],
+  "target": 684.8,
+  "O01_carrier": 0.34103469083200977,
+  "units": "G=c=surface_density=1, waves M=1"
+}

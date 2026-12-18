@@ -12,6 +12,12 @@
 
 **研究段階：探索的仮説・数値実験。重力波の人工的な蓄積、制御放出、実用発電、時間制御は未実証です。** 本プロジェクトは査読済み論文ではありません。着想は Eugene Numata によるもので、数式整理・コード・文書作成にはAI支援を利用しています。
 
+**Phase VII　重力波が一時的に残る条件**　[O01・閉じ込め機構](docs/PHASE_VII_O01_JA.md) · [O07・逆設計](docs/PHASE_VII_O07_JA.md) · [内部構造](results/phase_vii_o07/structure.png) · [保持と励振の比較](results/phase_vii_o07/performance.png)
+
+**O07の独立数値検証**　[検証報告書](docs/O07_INDEPENDENT_JA.md) · [別実装](verification/o07/) · [照合結果](results/o07_independent/comparison.csv) · [テスト記録](results/o07_independent/tests.txt)
+
+**Phase VI　軸性重力波の一時保持と漏出**　[研究報告書](docs/PHASE_VI_REVIEW_JA.md) · [保持と追加入射の比較](results/phase_vi/retention.png) · [計算結果と実行記録](results/phase_vi/)
+
 **Phase V　位相を揃える条件と必要質量**　[研究報告書](docs/PHASE_V_REVIEW_JA.md) · [比較図](results/phase_v/mass.png) · [計算結果と実行記録](results/phase_v/)
 
 **Phase IV　質量分布による重力波の集束**　[研究報告書](docs/PHASE_IV_REVIEW_JA.md) · [比較図](results/phase_iv/comparison.png) · [計算結果と実行記録](results/phase_iv/)
@@ -79,6 +85,16 @@ flowchart TD
 
 これらは弱い背景重力場でエネルギーがどこに届くかを調べた数値実験であり、**重力波の共振・蓄積・制御放出は未実証**である。
 
+### Phase VI・VII　重力波はどのような条件で残るか
+
+- **Phase VI**　理想化した一様密度星で、四重極（ℓ＝2）の中間モードのエネルギーが1/eに減る時間は684.8 Mだった。星は支配的エネルギー条件を破り、非圧縮の仮定にも因果性の問題がある。位相を選んだ第2波で流出を早める計算には追加の入射エネルギーが必要だった。[入射と流出の収支](results/phase_vi/release.csv)
+- **Phase VII・O01**　外側の曲率障壁の盛り上がりを取り除くと時定数は36.4 Mまで短くなった。この対照ではポテンシャルを直接変更しており、対応する星の存在は未確認。[障壁と表面の対照](results/phase_vii/controls.csv)
+- **Phase VII・O07**　9種類の状態方程式から207通りの静的な星を計算し、145通りが密度、支配的エネルギー条件、因果律、動径安定性、地平面の回避に関する検査を通過した。**ℓ＝2では684.8 Mの保持を再現できなかった。** ℓ＝40では3種類の状態方程式で同じ時定数を再現できた。各モードに周波数を合わせた長さ600 Mの波束で、入射終了の基準時刻から100 M後に約25.3%、1,000 M後に約6.8%が星内に残った。[逆算解](results/phase_vii_o07/inverse.csv) · [励振](results/phase_vii_o07/excitation.csv) · [四重極の対照](results/phase_vii_o07/quadrupoles.csv)
+
+時間の1 Mは GM/c³。割合の分母は選択した角次数の軸性成分に投入したエネルギーである。代表的な逆算解の周波数は同質量のPhase VIの中間モードの約22.6倍。一般の天体信号の捕捉効率や、人工装置による蓄積・制御放出は未確認である。
+
+**独立数値検証**　同じ担当AIが背景解から別の方法で再計算し、207背景の物理条件の判定と384モードの障壁下判定が一致した。中心周波数が障壁下にある84候補のうち、減衰率γだけ上下に幅を取っても範囲内に収まるのは68件。逆算した3解もこの追加検査を通過した。[候補別の判定](results/o07_independent/margins.csv)。第三者査読と観測的検証は未実施。N01〜N10とO01〜O10は追加候補として管理し、既存98項目を維持する。
+
 各研究IDの検証状態と実行記録は[研究索引](results/research_index.csv)から追跡できる。
 
 ## 4. 研究ロードマップ — 98項目
@@ -122,7 +138,7 @@ GPH Laboratoryでは、98項目と保存済み30実験を静的HTMLで公開閲�
 
 ## 6. 参加・引用
 
-[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) で、物理的な誤り、既存研究、再現結果、否定的結果、改善提案を歓迎する。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md)。引用情報は [CITATION.cff](CITATION.cff) を参照し、v0.6の引用には公開後に `git rev-parse 'v0.6^{commit}'` で取得した完全なコミットIDを併記する。他の版では対象のチェックアウトで `git rev-parse HEAD` を使う。
+[GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) で、物理的な誤り、既存研究、再現結果、否定的結果、改善提案を歓迎する。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md)。引用情報は [CITATION.cff](CITATION.cff) を参照し、Phase VI・VIIと独立検証の引用には対象コミットの完全なIDを併記する。Phase I〜Vを収録したv0.6の引用には `git rev-parse 'v0.6^{commit}'` で取得した完全なコミットIDを併記する。他の版では対象のチェックアウトで `git rev-parse HEAD` を使う。
 
 ## 7. 研究資料
 

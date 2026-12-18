@@ -1,0 +1,43 @@
+test_area_and_conservation (test_capacitor.Capacitor) ... ok
+test_brill_vacuum_and_convergence (test_curvature.Curvature) ... ok
+test_energy_and_clocks (test_curvature.Curvature) ... ok
+test_envelope_normalization (test_curvature.Curvature) ... ok
+test_interference_and_stress (test_curvature.Curvature) ... ok
+test_orders_and_frame_dependence (test_curvature.Curvature) ... ok
+test_pulse_and_weak_limit (test_curvature.Curvature) ... ok
+test_validation (test_curvature.Curvature) ... ok
+test_backlog (test_framework.Laboratory) ... ok
+test_chords (test_framework.Laboratory) ... ok
+test_dispersive_time_mode (test_framework.Laboratory) ... ok
+test_flux_and_convergence (test_framework.Laboratory) ... ok
+test_inverse_and_clocks (test_framework.Laboratory) ... ok
+test_reflecting_boundaries_and_source (test_framework.Laboratory) ... ok
+test_total_internal_reflection (test_framework.Laboratory) ... ok
+test_validation (test_framework.Laboratory) ... ok
+test_chirp_convergence_and_balance (test_phase_ii.CouplingTests) ... ok
+test_dimensions (test_phase_ii.CouplingTests) ... ok
+test_projection_and_causal_response (test_phase_ii.CouplingTests) ... ok
+test_resonance_and_load (test_phase_ii.CouplingTests) ... ok
+test_scattered_field_and_boost (test_phase_ii.CouplingTests) ... ok
+test_weak_stack (test_phase_ii.CouplingTests) ... ok
+test_critical_disk_independent_integral (test_phase_iv.Lensing) ... ok
+test_equal_power_alignment (test_phase_iv.Lensing) ... ok
+test_exterior_and_mass (test_phase_iv.Lensing) ... ok
+test_point_and_vacuum (test_phase_iv.Lensing) ... ok
+test_reciprocity_projection_and_tilt (test_phase_iv.Lensing) ... ok
+test_array_with_legacy_solver (test_phase_v.Wavefront) ... ok
+test_bound_and_compact_subtraction (test_phase_v.Wavefront) ... ok
+test_mode_control_and_delay (test_phase_v.Wavefront) ... ok
+test_phase_and_geometry (test_phase_v.Wavefront) ... ok
+test_point_independent (test_phase_v.Wavefront) ... ok
+test_selected_band_with_phase_iv_propagator (test_phase_v.Wavefront) ... ok
+test_outward_flux_after_excitation (test_phase_vi.AxialPerturbations) ... ok
+test_phase_control_and_regression_tables (test_phase_vi.AxialPerturbations) ... ok
+test_reference_poles_and_width (test_phase_vi.AxialPerturbations) ... ok
+test_surface_jump_and_center (test_phase_vi.AxialPerturbations) ... ok
+test_vacuum_passes_and_horizon_is_not_storage (test_phase_vi.AxialPerturbations) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 17.267s
+
+OK

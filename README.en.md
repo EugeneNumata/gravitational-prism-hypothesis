@@ -10,6 +10,12 @@ Research initiated: 2026-12-18
 
 **Status: exploratory hypothesis and numerical studies. No artificial gravitational-wave storage, controlled release, practical power generation or time control has been demonstrated.** This is not a peer-reviewed paper. AI assistance is used in mathematical organization, software development and documentation.
 
+**Phase VII — Conditions for temporary trapping** · [O01 mechanism](docs/PHASE_VII_O01_JA.md) · [O07 inverse design](docs/PHASE_VII_O07_JA.md) · [Stellar structure](results/phase_vii_o07/structure.png) · [Retention and excitation](results/phase_vii_o07/performance.png)
+
+**O07 numerical cross-check** · [Report in Japanese](docs/O07_INDEPENDENT_JA.md) · [Independent implementation](verification/o07/) · [Comparison](results/o07_independent/comparison.csv) · [Test log](results/o07_independent/tests.txt)
+
+**Phase VI — Temporary trapping and leakage of axial waves** · [Report in Japanese](docs/PHASE_VI_REVIEW_JA.md) · [Second-pulse comparison](results/phase_vi/retention.png) · [Results and logs](results/phase_vi/)
+
 **Phase V — Wavefront alignment and mass requirements** · [Report in Japanese](docs/PHASE_V_REVIEW_JA.md) · [Comparison figure](results/phase_v/mass.png) · [Numerical results and run logs](results/phase_v/)
 
 **Phase IV — Gravitational-wave focusing by distributed masses** · [Report in Japanese](docs/PHASE_IV_REVIEW_JA.md) · [Comparison figure](results/phase_iv/comparison.png) · [Numerical results and run logs](results/phase_iv/)
@@ -58,6 +64,16 @@ At 100 Hz, the linear tidal amplitude scaled with strain and the averaged Ricci 
 
 These weak-field simulations describe the spatial redistribution of energy. **Gravitational-wave resonance, storage and controlled release remain undemonstrated in GPH.**
 
+### Phases VI and VII · When does wave energy remain inside a star?
+
+- **Phase VI.** The middle quadrupole mode (ℓ = 2) of an idealized uniform-density star had an energy e-folding time of 684.8 M. The star violates the dominant energy condition, and incompressibility raises a causality problem. A phase-selected second pulse accelerated leakage at an additional energy cost. [Energy balance](results/phase_vi/release.csv)
+- **Phase VII, O01.** Removing the exterior curvature barrier above its surface value shortened the lifetime to 36.4 M. This diagnostic directly edits the potential. A corresponding physical star has yet to be established. [Barrier and surface controls](results/phase_vii/controls.csv)
+- **Phase VII, O07.** Across nine equations of state, 145 of 207 static stellar models passed the density, dominant energy, causality, radial stability and horizon checks. **The quadrupole search did not reproduce 684.8 M.** At ℓ = 40, three equations of state yielded that lifetime. With 600 M packets tuned separately to each mode, about 25.3% of the input energy remained inside at 100 M after the reference end of the pulse and 6.8% at 1,000 M. [Inverse solutions](results/phase_vii_o07/inverse.csv) · [Excitation](results/phase_vii_o07/excitation.csv) · [Quadrupole controls](results/phase_vii_o07/quadrupoles.csv)
+
+One time unit M is GM/c³. Fractions use only the energy incident in the selected axial multipole. At equal mass the representative inverse solution oscillates about 22.6 times faster than the Phase VI middle mode. Capture efficiency for generic astrophysical signals, engineered storage and controlled release remain unverified.
+
+**Numerical cross-check.** The same AI assistant implemented a separate calculation starting with the stellar backgrounds. Classifications agreed for all 207 backgrounds and 384 modes. Of 84 grid candidates with central frequencies below the barrier, 68 remained in the interval when allowing one damping rate γ on each side. All three inverse solutions also passed this supplemental check. [Margins by candidate](results/o07_independent/margins.csv). External peer review and observational validation remain open. N01–N10 and O01–O10 are proposals outside the 98 registered questions.
+
 ## Roadmap
 
 The 98 research questions include the original 74 (A–H), 14 on physical coupling and energy harvesting (I), and 10 on nonlinear waves and backreaction (L). We will compare physical material response against hypothetical device requirements, explicitly separating numerical boosts from physical values. Resonant-mass detectors provide a benchmark for indirect energy transfer; absorption cross section, finite signal duration, electrical loading and net energy balance must be evaluated.
@@ -79,6 +95,6 @@ Logs: [white noise](gph_01e_results.txt), [colored noise](gph_01e_colored_result
 
 ## Participate and cite
 
-Use [GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) for corrections, reproduction reports, negative findings and research proposals. See [contribution guidelines](CONTRIBUTING.md) and [citation metadata](CITATION.cff). When citing v0.6 after release, include the full commit ID from `git rev-parse 'v0.6^{commit}'`. For another checkout, use `git rev-parse HEAD`. Public observational data are available through [GWOSC](https://gwosc.org/).
+Use [GitHub Issues](https://github.com/EugeneNumata/gravitational-prism-hypothesis/issues) for corrections, reproduction reports, negative findings and research proposals. See [contribution guidelines](CONTRIBUTING.md) and [citation metadata](CITATION.cff). For Phases VI–VII and the numerical cross-check, cite the full commit ID of the revision used. When citing v0.6 (Phases I–V), include the full commit ID from `git rev-parse 'v0.6^{commit}'`. For another checkout, use `git rev-parse HEAD`. Public observational data are available through [GWOSC](https://gwosc.org/).
 
 **Science belongs to everyone.**

@@ -1,0 +1,10 @@
+table,rows,max_scaled_abs_difference
+checks.csv,24,2.3436808049837055e-13
+inverse.csv,3,0
+limits.csv,9,0
+modes.csv,384,0
+o01.csv,4,2.1316282072803006e-13
+packets.csv,14,2.62209857567788e-17
+profiles.csv,1604,0
+stars.csv,207,0
+traces.csv,6307,2.7755575615628914e-17

@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "experiments/phase_vi.py": "413d05610797be1b805813a3e0ceb4d5f7d93e2dcfdf83fe94599d9c5f6e9244",
+    "gph/relativity_mat_core/axial.py": "f0ade0ce49971173ca29de85094bbffa98fde975cbe1872f1eb2ecaa679f8474",
+    "gph/relativity_mat_core/axial_time.py": "3ad51895b99a75908b69e9e61cc38f1673d382f3e3369af63a1e97ceb61d9316"
+  },
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "seed": null,
+  "l": 2,
+  "mass_solar_for_SI": 100.0,
+  "units": "G=c=M=1",
+  "time_sign": "exp(-i omega t)",
+  "launch_left": 70.0,
+  "control_surface": 30.0,
+  "reference": "Tominaga et al. Table I and Schwarzschild l=2 n=0",
+  "capture_sample": 100.0,
+  "packet": "sin^4 envelope, carrier centered on packet, initially ingoing"
+}
