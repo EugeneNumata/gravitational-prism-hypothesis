@@ -1,8 +1,7 @@
 import unittest
-import hashlib
 import json
 import numpy as np
-from experiments.phase_vii_o07 import ROOT, RESULTS, read, Star, EOS, Channel, low_pole, packet
+from experiments.phase_vii_o07 import ROOT, RESULTS, read, Star, EOS, Channel, low_pole, packet, source_digest
 from gph.relativity_mat_core.tov_modes import shooting_check, asymptotic
 
 
@@ -17,7 +16,18 @@ class InverseDesign(unittest.TestCase):
         self.assertLess(max(float(r['abs_error']) for r in rows),1e-6)
         self.assertEqual(len(read(RESULTS/'research_index.csv')),98)
         for f,expected in json.loads((D/'input.json').read_text())['sha256'].items():
-            self.assertEqual(hashlib.sha256((ROOT/f).read_bytes()).hexdigest(),expected)
+            self.assertEqual(source_digest(ROOT/f),expected)
+
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        with TemporaryDirectory() as folder:
+            probe=Path(folder)/'probe.csv'
+            probe.write_bytes(b'x,y\r\n1,2\r\n')
+            crlf=source_digest(probe)
+            probe.write_bytes(b'x,y\n1,2\n')
+            self.assertEqual(source_digest(probe),crlf)
+            probe.write_bytes(b'x,y\n1,3\n')
+            self.assertNotEqual(source_digest(probe),crlf)
 
     def test_eos_and_tov(self):
         for s,b in [(.98,0.),(1.,.15),(1/3,0.)]:

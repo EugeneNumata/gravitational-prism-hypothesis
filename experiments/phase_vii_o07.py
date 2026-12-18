@@ -26,6 +26,14 @@ def read(path):
         return list(csv.DictReader(file))
 
 
+def source_digest(path):
+    """Git stores CSV as LF. Preserve every byte except CRLF line endings."""
+    raw = path.read_bytes()
+    if path.suffix == '.csv':
+        raw = raw.replace(b'\r\n',b'\n')
+    return hashlib.sha256(raw).hexdigest()
+
+
 def benchmark(out):
     table = []
     for ref in read(RESULTS/'phase_vii/controls.csv'):
@@ -169,7 +177,8 @@ def run(out):
                 units='G=c=epsilon_surface=1, perturbations scaled with each M',
                 waveform='complex sin^4 packet normalized by incident channel energy',
                 pole_selection='stable C>=1/3, low branch near well minimum',
-                sha256={f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in files})
+                csv_digest='CRLF normalized to LF per .gitattributes',
+                sha256={f:source_digest(ROOT/f) for f in files})
     (out/'input.json').write_text(json.dumps(meta,indent=2)+'\n')
     print(out.name)
 

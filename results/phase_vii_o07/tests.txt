@@ -52,6 +52,6 @@ test_quadrupole_controls (test_phase_vii_o07.InverseDesign) ... ok
 test_surface_and_multipole (test_phase_vii_o07.InverseDesign) ... ok
 
 ----------------------------------------------------------------------
-Ran 52 tests in 20.074s
+Ran 52 tests in 19.997s
 
 OK
